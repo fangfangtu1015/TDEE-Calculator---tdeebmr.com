@@ -142,6 +142,24 @@ const Calc = {
     return 'Above Average';
   },
 
+  // Waist-to-hip ratio. Waist and hip are both circumferences, so the units
+  // cancel and the ratio is identical in cm and inches.
+  whr: (waistCm, hipCm) => waistCm / hipCm,
+
+  // Bands are the WHO (1995, TRS 854) abdominal-obesity action levels.
+  // WHO also defines central obesity as WHR >= 0.90 (men) / >= 0.85 (women),
+  // which is the flag returned as `centralObesity`.
+  whrCategory: (waistToHip, sex) => {
+    if (sex === 'male') {
+      if (waistToHip < 0.90) return { label: 'Low risk', color: '#22c55e', centralObesity: false };
+      if (waistToHip < 1.00) return { label: 'Increased risk', color: '#f59e0b', centralObesity: true };
+      return { label: 'Substantially increased risk', color: '#ef4444', centralObesity: true };
+    }
+    if (waistToHip < 0.80) return { label: 'Low risk', color: '#22c55e', centralObesity: false };
+    if (waistToHip < 0.85) return { label: 'Increased risk', color: '#f59e0b', centralObesity: false };
+    return { label: 'Substantially increased risk', color: '#ef4444', centralObesity: true };
+  },
+
   // Ideal Weight formulas
   idealWeight: (heightCm, sex) => {
     const inchesOver5ft = Math.max(0, Calc.cmToInches(heightCm) - 60);

@@ -386,6 +386,7 @@ section p { margin-bottom: 16px; }
 .card-icon-meth { background: #e0f2fe; color: #075985; }
 .card-icon-disc { background: #fee2e2; color: #991b1b; }
 .card-icon-priv { background: #ede9fe; color: #5b21b6; }
+.card-icon-whr { background: #f5d0fe; color: #86198f; }
 
 .card h3 {
   font-size: 1.1rem;
