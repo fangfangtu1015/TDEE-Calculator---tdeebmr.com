@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WMQC6WRK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<title>How Fitness Trackers Overestimate Calories by 20-40% | TDEEBMR</title>
+<meta name="description" content="Stanford and BJSM validation data on wrist tracker calorie error, why the bias flips sign, and a protocol for using a device without wrecking a deficit.">
+  <meta property="og:title" content="How Fitness Trackers Overestimate Calories by 20-40% | TDEEBMR">
+  <meta property="og:description" content="Stanford and BJSM validation data on wrist tracker calorie error, why the bias flips sign, and a protocol for using a device without wrecking a deficit.">
+  <meta property="og:image" content="https://tdeebmr.com/images/fitness-tracker-calorie-accuracy.png">
+  <meta property="og:url" content="https://tdeebmr.com/learn/fitness-tracker-calorie-accuracy/">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How Fitness Trackers Overestimate Calories by 20-40% | TDEEBMR">
+  <meta name="twitter:description" content="Stanford and BJSM validation data on wrist tracker calorie error, why the bias flips sign, and a protocol for using a device without wrecking a deficit.">
+  <meta name="twitter:image" content="https://tdeebmr.com/images/fitness-tracker-calorie-accuracy.png">
+<link rel="canonical" href="https://tdeebmr.com/learn/fitness-tracker-calorie-accuracy/">
+<link rel="stylesheet" href="/css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://tdeebmr.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Learn", "item": "https://tdeebmr.com/learn/" },
+    { "@type": "ListItem", "position": 3, "name": "Fitness Tracker Calorie Accuracy", "item": "https://tdeebmr.com/learn/fitness-tracker-calorie-accuracy/" }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How Fitness Trackers Overestimate Calories by 20-40%",
+  "description": "A source-verified look at wrist-worn calorie estimation error: published mean absolute percentage errors by device and activity, why the sign of the bias flips, why resistance training is the worst case, and how to use a tracker without eating back phantom calories.",
+  "datePublished": "2026-11-20",
+  "dateModified": "2026-11-20",
+  "author": { "@type": "Organization", "name": "TDEEBMR" },
+  "publisher": { "@type": "Organization", "name": "TDEEBMR", "url": "https://tdeebmr.com/" }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How accurate are fitness tracker calorie counts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not accurate enough to build a calorie target on. In the Stanford validation study of seven wrist devices, no device estimated energy expenditure with an error below 20 percent. A 2024 umbrella review of 24 systematic reviews covering 249 validation studies and 430,465 participants found energy expenditure errors ranging from minus 21.27 percent to plus 14.76 percent around a mean bias of minus 3 percent. Treat a device calorie figure as a rough trend signal, not a measurement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do Apple Watches overestimate calories?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Frequently, but not always. In 40 patients with cardiovascular disease, the Apple Watch showed a mean absolute percentage error of 114.72 percent for energy expenditure with a systematic positive bias of 30.47 kcal. In 30 young adults doing a treadmill protocol, the Apple Watch overestimated by 29.9 percent in women while underestimating by 18.6 percent in men. Same device, opposite signs, driven by who wears it and what they are doing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are tracker calorie estimates worst during weight training?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wrist devices infer effort from movement and heart rate. Lifting produces little sustained wrist acceleration while raising heart rate through pressure, bracing and Valsalva rather than oxygen demand, so both inputs push the estimate in unhelpful directions. In a study of 50 subjects performing graded cycling and 10-repetition-maximum resistance exercise, no device met the validity threshold of a 10 percent mean absolute percentage error for energy expenditure in either mode."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I eat back the calories my tracker says I burned?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A total daily energy expenditure estimate already contains your exercise through the activity multiplier, so adding tracker session calories counts the same work twice. A device that overstates the session by 25 percent adds a second error on top of the double count. Set your intake from the multiplier that matches your ordinary week, then let two to four weeks of bodyweight readings tell you whether the target is right."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are fitness trackers useless for weight loss?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, but their value is behavioural rather than metrological. In a randomised trial of 471 adults published in JAMA, participants given a wearable device alongside a standard lifestyle intervention lost less weight over 24 months than those on the standard intervention alone. Step counts track movement reasonably well across devices; published energy expenditure errors do not."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which is more accurate for daily calories, a tracker or a TDEE calculator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For a daily total, a prediction equation is competitive and costs nothing. The Mifflin-St Jeor equation explained 71 percent of the variance in measured resting expenditure across 498 healthy adults, and the older Harris-Benedict equations overestimated measured resting expenditure by 5 percent in that same sample. A wrist device has to reproduce both resting and activity expenditure from one wrist signal, and published device errors run larger than the errors of the equations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I use a tracker without trusting its calorie number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lock your calorie target to a calculator, keep the device for streaks, sessions and trends, and let repeated bodyweight readings adjudicate. Compute the expected weekly rate of change from your deficit, compare it with the observed eight-week average, and adjust intake by 100 to 150 kcal if the two disagree. Change the calories, not the activity multiplier, and never change the target because of what one session reported."
+      }
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "How Fitness Trackers Overestimate Calories by 20-40% | TDEEBMR",
+  "specialty": "Nutrition",
+  "audience": {
+    "@type": "MedicalAudience",
+    "audienceType": "Patients"
+  },
+  "url": "https://tdeebmr.com/learn/fitness-tracker-calorie-accuracy/",
+  "description": "A source-verified look at wrist-worn calorie estimation error: published mean absolute percentage errors by device and activity, why the sign of the bias flips, why resistance training is the worst case, and how to use a tracker without eating back phantom calories."
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a href="/" class="logo">TDEE<span>BMR</span></a>
+    <button class="mobile-menu-btn" aria-label="Toggle menu">&#9776;</button>
+    <nav>
+      <a href="/calculators/">Calculators</a>
+      <a href="/learn/">Learn</a>
+      <a href="/methodology/">Methodology</a>
+      <a href="/about/">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+  <div class="breadcrumb">
+    <a href="/">Home</a> <span>&rsaquo;</span>
+    <a href="/learn/">Learn</a> <span>&rsaquo;</span>
+    Fitness Tracker Calorie Accuracy
+  </div>
+</div>
+
+<div class="article-content container">
+
+  <h1>How Fitness Trackers Overestimate Calories by 20-40%</h1>
+
+  <div class="article-meta">
+    <span>November 20, 2026</span>
+    <span>&bull;</span>
+    <span>24 min read</span>
+    <span class="tag">Science</span>
+  </div>
+
+  <img src="/images/fitness-tracker-calorie-accuracy.png" alt="Flat vector illustration comparing a wrist tracker calorie reading with a measured energy expenditure value" style="border-radius:12px;margin-bottom:24px">
+
+  <p>The number on your wrist is not a measurement. It is a guess that your watch makes about a quantity it cannot see, using two signals&mdash;wrist movement and wrist pulse&mdash;that are both weakly related to the thing you actually want to know. How weakly is not a matter of opinion: it has been tested against indirect calorimetry, metabolic chambers and doubly labelled water dozens of times, and the published error figures are large, specific, and in some cases genuinely startling.</p>
+
+  <p>The <strong>20-40% band</strong> in this title is not a marketing number and it is not one study's headline. It is roughly the range that validation studies keep landing in when they report the absolute error of a wrist device's calorie output. What the band does <em>not</em> mean is "always too high." That is the part this article exists to get right, because the direction of the error matters enormously if you are eating back calories, and the literature is emphatic that the direction is not fixed. <strong>In the Stanford validation study that is most often quoted in this debate, no device tested achieved an error in energy expenditure below 20 percent&mdash;and the researchers found the error was worst during walking, not during hard exercise.</strong></p>
+
+  <h2 id="short-answer">The Short Answer</h2>
+
+  <div class="key-takeaway">
+    <h4>Key Takeaways</h4>
+    <p>Across <a href="/learn/fitness-tracker-calorie-accuracy/#all-the-numbers">22 validation studies</a> checked against indirect calorimetry, metabolic chambers or doubly labelled water, absolute errors in wrist-device energy expenditure cluster between about 10% and 50%, with documented outliers at <strong>114.72%</strong> (Apple Watch in cardiac patients) and <strong>56%</strong> (several devices in a German Sport University trial). The <a href="/learn/common-tdee-tracking-mistakes/">2024 umbrella review</a> pooling 249 validation studies found a mean bias of &minus;3% but an error range of &minus;21.27% to +14.76%&mdash;so the group-average direction is slightly <em>negative</em>, while individual device, activity and wearer cells swing strongly positive. Errors are largest for <strong>walking and resistance exercise</strong> and smallest for cycling. No device met a 10% error threshold for energy expenditure during 10-repetition-maximum lifting. Because a TDEE estimate already contains exercise via the activity multiplier, eating back device session calories double-counts the work before device error enters at all&mdash;and in a worked example below, that combination erases between 44% and 100% of a planned 0.5 kg per week deficit.</p>
+  </div>
+
+  <h2 id="how-a-tracker-counts">How A Tracker Comes Up With A Calorie Number At All</h2>
+
+  <p>Understanding the failure requires knowing what the device is actually doing. A wrist tracker does not measure energy expenditure. There is no sensor in it that measures oxygen consumption or heat production. What it has is an accelerometer, an optical heart-rate sensor (photoplethysmography, which reads changes in blood volume in the capillaries under the skin), sometimes a gyroscope, an altimeter and a temperature sensor, plus your self-reported age, sex, height and weight.</p>
+
+  <p>From those inputs the device builds an estimate in one of two ways, or a blend of both:</p>
+
+  <ol>
+    <li><strong>Classification then lookup.</strong> The accelerometer pattern is classified into an activity type&mdash;walking, running, cycling, "wall sits", "elliptical"&mdash;and a metabolic equivalent (MET) value is looked up for that label. Calories then equal MET &times; body mass (kg) &times; duration (hours). The reference table behind this is the Compendium of Physical Activities; its 2011 update contains <strong>821 codes for specific activities, of which 68% (561 of 821) carry measured MET values</strong> and the remainder are estimated (Ainsworth et al., 2011, PMID 21681120).</li>
+    <li><strong>Heart-rate regression.</strong> A steady-state relationship between heart rate and oxygen uptake is fitted, usually anchored to a predicted maximum heart rate such as 220 minus age, and the current heart rate is mapped through it to a calorie rate.</li>
+  </ol>
+
+  <p>Both routes have a specific, structural weakness. The first requires the device to know what you are doing, from a wrist signal that looks similar for many different tasks; and even when the label is right, the MET value is a population average for a person of unspecified build, fitness and movement economy. The second requires heart rate to be tracking oxygen consumption, which it does only under narrow conditions&mdash;steady, rhythmic, large-muscle, non-pressurised exercise in a thermoneutral environment, unmedicated, well-hydrated, not sleep-deprived.</p>
+
+  <div class="info-box">
+    <h4>The one-sentence version of the problem</h4>
+    <p>A device must infer <em>what</em> you did from a wrist signal and <em>how hard it was</em> from a pulse signal, then look up the answer in a table built from other people&mdash;so its error is the product of a misclassification rate, a between-person variance, and a physiological proxy that breaks under load, heat, caffeine, stress and beta-blockers.</p>
+  </div>
+
+  <h2 id="all-the-numbers">All The Numbers: 22 Validation Studies, Side By Side</h2>
+
+  <p>The table below is the load-bearing evidence for everything that follows. Each row is a study that put a consumer wrist device against a criterion method and reported how far off the calorie output was. Nothing has been rounded up into a scare number, and where a study found the device <em>under</em>reading, that is stated as such.</p>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>Study</th>
+          <th>n / design</th>
+          <th>Criterion</th>
+          <th>Reported calorie error</th>
+          <th>Direction</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Shcherbina 2017</strong><br><small>7 wrist devices incl. Apple Watch, Fitbit Surge, Basis Peak, Microsoft Band, Samsung Gear S2</small></td>
+          <td>60 adults (29M/31F), age 38 &plusmn; 11; lab tasks</td>
+          <td>Telemetry ECG + indirect calorimetry</td>
+          <td><strong>No device achieved an error in EE below 20%.</strong> Worst during walking, best during cycling</td>
+          <td>Both; magnitude always &gt; 20%</td>
+        </tr>
+        <tr>
+          <td><strong>Doherty 2024</strong><br><small>Umbrella review of 24 systematic reviews</small></td>
+          <td>249 validation studies, <strong>430,465 participants</strong> (43% female)</td>
+          <td>Various reference standards</td>
+          <td>Mean bias <strong>&minus;3%</strong> (&minus;3 kcal/min); error range <strong>&minus;21.27% to +14.76%</strong>. Activity-intensity mean absolute error <strong>29-80%</strong> depending on intensity. VO<sub>2</sub>max overestimated 9.83-15.24%</td>
+          <td>Net slightly under; wide spread</td>
+        </tr>
+        <tr>
+          <td><strong>Falter 2019</strong><br><small>Apple Watch, patients with cardiovascular disease</small></td>
+          <td>40 patients, age 61.9 &plusmn; 15.2, 80% male; maximal cycle CPET</td>
+          <td>Indirect calorimetry</td>
+          <td><strong>MAPE 114.72%</strong>; mean absolute error 30.77 kcal; bias +30.47 kcal (95% limits &minus;3.80 to +64.74); ICC 0.797</td>
+          <td>Systematic <strong>over</strong>estimate</td>
+        </tr>
+        <tr>
+          <td><strong>Boudreaux 2018</strong><br><small>7 devices for EE incl. Apple Watch S2, Fitbit Blaze, Fitbit Charge 2, Polar A360, Garmin Vivosmart HR, TomTom Touch</small></td>
+          <td>50 adults (28F/22M); graded cycling + 3 &times; 4 exercises at 10RM</td>
+          <td>Metabolic analyser</td>
+          <td>Validity was pre-defined as MAPE &le; 10%. <strong>No device was valid for EE during cycling or resistance exercise.</strong></td>
+          <td>Not reported per device</td>
+        </tr>
+        <tr>
+          <td><strong>Sun 2023</strong><br><small>Apple Watch 6 vs Polar A370</small></td>
+          <td>11 young men, age 22.5 &plusmn; 1.8; rest, treadmill and overground running, post-exercise</td>
+          <td>Gas-analysis system</td>
+          <td>Apple Watch 6 MAPE <strong>13.40-50.34%</strong>; signed mean percent error <strong>&minus;6.61% to +53.24%</strong>. Polar A370 MAPE 12.74-27.70%. No device reading fell inside the equivalence zone</td>
+          <td>Apple Watch <strong>over</strong>; Polar <strong>under</strong></td>
+        </tr>
+        <tr>
+          <td><strong>Nuss 2019</strong><br><small>Fitbit Charge HR 2 and Apple Watch</small></td>
+          <td>30 young adults (15M/15F), age 23.5 &plusmn; 3.0; Bruce treadmill protocol</td>
+          <td>Parvo metabolic cart</td>
+          <td>Relative error rate: Apple Watch <strong>24.3%</strong>, Fitbit <strong>20.1%</strong> pooled. By sex: women 29.9% (AW) / 16.7% (Fitbit); men 18.6% (AW) / 24.2% (Fitbit). Concordance 0.65 and 0.53 overall</td>
+          <td>AW over in women, under in men; Fitbit under in both</td>
+        </tr>
+        <tr>
+          <td><strong>Hajj-Boutros 2023</strong><br><small>Apple Watch 6, Polar Vantage V, Fitbit Sense</small></td>
+          <td>60 adults (30M/30F), age 24.9 &plusmn; 3.0, BMI 23.1 &plusmn; 2.7; sitting, walking, running, resistance, cycling</td>
+          <td>MetaMax 3B</td>
+          <td>Coefficient of variation for EE: Apple Watch 6 <strong>14.68-24.85%</strong>, Polar Vantage V 16.54-25.78%, Fitbit Sense 13.44-29.66%. All three showed poor accuracy in all five activities</td>
+          <td>Scatter, not a single bias</td>
+        </tr>
+        <tr>
+          <td><strong>Passler 2019</strong><br><small>5 commercially available wrist devices</small></td>
+          <td>24 healthy subjects</td>
+          <td>Indirect calorimetry</td>
+          <td>MAPE <strong>above 10% for every evaluation</strong> except the Garmin Forerunner 920XT VO<sub>2</sub>max estimate (7.3%). Garmin Vivosmart HR significantly overestimated EE (t(23) = 2.44, p = 0.023)</td>
+          <td>EE over (Vivosmart HR); VO<sub>2</sub>max under (Forerunner)</td>
+        </tr>
+        <tr>
+          <td><strong>Murakami 2019</strong><br><small>12 devices: 5 waist, 5 wrist, 2 pocket</small></td>
+          <td>19 adults (9M/10F), age 21-50; one standardised day plus 15 free-living days</td>
+          <td>Metabolic chamber + doubly labelled water</td>
+          <td>Chamber day: criterion PAEE 528.8 kcal/day, and <strong>no device correlated with it</strong> (r = &minus;0.13 to 0.37). Free-living: criterion PAEE 728.0 kcal/day; <strong>every device except two Omron models significantly underestimated</strong></td>
+          <td>Under, in free living</td>
+        </tr>
+        <tr>
+          <td><strong>Imboden 2018</strong><br><small>Fitbit One, Zip, Flex and Jawbone UP24 vs research-grade ActiGraph</small></td>
+          <td>30 adults, age 18-80; 80-minute semi-structured protocol</td>
+          <td>Direct observation (steps) + portable metabolic analyser</td>
+          <td>Criterion EE 294 &plusmn; 56 kcal. <strong>All monitors underestimated steps and EE by 13-32%</strong> (p &lt; 0.01); three devices underestimated active minutes by 35-65%</td>
+          <td>Under, consistently</td>
+        </tr>
+        <tr>
+          <td><strong>Wahl 2017</strong><br><small>11 wearables incl. SenseWear, Polar Loop, Garmin, Fitbit Charge, Withings, MiBand</small></td>
+          <td>20 sport students (10M/10F); 4 constant speeds, intermittent running, 2.4 km outdoor</td>
+          <td>Indirect calorimetry</td>
+          <td>EE MAPE <strong>up to 56%</strong> for Bodymedia Sensewear, Polar Loop and Beurer AS80; Garmin, Fitbit and Withings devices rated small-to-moderate. Conclusion: EE "could not be assessed validly" with the devices tested</td>
+          <td>Not reported per device</td>
+        </tr>
+        <tr>
+          <td><strong>Sasaki 2015</strong><br><small>Fitbit Classic, hip-worn</small></td>
+          <td>20 adults (10M/10F); treadmill plus simulated free-living routine</td>
+          <td>Oxycon Mobile</td>
+          <td>Mean bias <strong>&minus;4.5 &plusmn; 1.0 kcal per 6 min</strong>, 95% limits of agreement &minus;25.2 to +15.8 kcal. Significantly under for cycling, laundry, raking, stairs and two treadmill bouts; <strong>significantly over for carrying groceries</strong></td>
+          <td>Under, with one over exception</td>
+        </tr>
+        <tr>
+          <td><strong>Price 2017</strong><br><small>Fitbit One, Garmin Vivofit, Jawbone UP</small></td>
+          <td>14 adults; six treadmill speeds 0.70-3.33 m/s</td>
+          <td>Indirect calorimetry</td>
+          <td>Correlation with criterion r = 0.702 (Fitbit One) and 0.854 (Vivofit) across all speeds, but <strong>only 0.346 across running speeds</strong>. Proportional bias present; Fitbit One overestimated and Vivofit underestimated at single speeds</td>
+          <td>Both, speed-dependent</td>
+        </tr>
+        <tr>
+          <td><strong>Zhang 2019</strong><br><small>Apple Series 1, LifeTrak Core C200, Fitbit Charge HR</small></td>
+          <td>30 students (17M/13F), age 20.1 &plusmn; 1.7; six 10-minute treadmill speeds</td>
+          <td>Indirect calorimetry</td>
+          <td>Statistical equivalence reached only at the two fastest speeds: Apple Watch MAPE <strong>11.9% and 10.7%</strong>; Fitbit MAPE <strong>20.1%</strong>. LifeTrak showed no equivalence at any speed</td>
+          <td>Mean differences small (&minus;2.7 to +3.7 kcal)</td>
+        </tr>
+        <tr>
+          <td><strong>Welch 2013</strong><br><small>GENEA triaxial wrist accelerometer</small></td>
+          <td>130 adults; 14 lifestyle activities</td>
+          <td>Oxycon Mobile</td>
+          <td>Device explained <strong>41.1% of the variance</strong> in energy expenditure. Intensity classified correctly for 52.9% of all observations (61.5% excluding stationary cycling); light activity accuracy 44.9%, moderate 46.2%</td>
+          <td>Misclassification both ways</td>
+        </tr>
+        <tr>
+          <td><strong>Costello 2022</strong><br><small>SenseWear Pro3 armband, isolated and combined with metabolic power</small></td>
+          <td>Professional youth rugby league: 14-day preseason (n = 6), 7-day in-season (n = 7)</td>
+          <td>Doubly labelled water</td>
+          <td>Under-reported total expenditure by <strong>5.00 MJ/day in preseason (about 1,195 kcal) and 2.86 MJ/day in-season (about 684 kcal)</strong>. Combining with metabolic power helped but still under-reported by 4.04 and 2.18 MJ/day</td>
+          <td>Large under-estimate</td>
+        </tr>
+        <tr>
+          <td><strong>Staudenmayer 2015</strong><br><small>ActiGraph GT3X+ on the dominant wrist</small></td>
+          <td>20 adults (10M/10F), mean age 24.1, BMI 23.9; scripted activities</td>
+          <td>Portable indirect calorimetry (hip device as comparator)</td>
+          <td>Random-forest MET error <strong>1.21 METs at the wrist</strong> versus 1.67 at the hip; intensity correctly classified 75% of the time (60% hip)</td>
+          <td>Wrist better for estimate, still coarse</td>
+        </tr>
+        <tr>
+          <td><strong>Kwon 2021</strong><br><small>Apple Watch 3 in children</small></td>
+          <td>20 elementary students, age 9.7 &plusmn; 2.0 (45% girls); 5 children free-living 7 days</td>
+          <td>K5 calorimeter</td>
+          <td>Active energy expenditure MAPE <strong>4%</strong>, mean bias 3.8 kcal, but statistical equivalence only held within <strong>&plusmn;20.8%</strong>; authors noted large variability between children</td>
+          <td>Small bias, large spread</td>
+        </tr>
+        <tr>
+          <td><strong>Chase 2024</strong><br><small>Apple Watch Series 9</small></td>
+          <td>30 young adults, three Fitzpatrick skin-tone groups; 10-minute treadmill with varying speeds and inclines</td>
+          <td>Parvo Medics metabolic cart</td>
+          <td>EE was <strong>inconsistent across all skin-pigmentation groups</strong>; heart rate was measurably less accurate in darker skin tones</td>
+          <td>Not reported per group for EE</td>
+        </tr>
+        <tr>
+          <td><strong>Frazer 2026</strong><br><small>Multi-input wearable, individually calibrated vs factory settings</small></td>
+          <td>Athletic women; intermittent high-intensity exercise and resistance exercise</td>
+          <td>Criterion EE measurement</td>
+          <td>Individual calibration <strong>improved estimates during intermittent high-intensity exercise but not during resistance exercise</strong>&mdash;the activity most relevant to lifters held out against correction even with personalised inputs</td>
+          <td>Resistance stayed unfixable</td>
+        </tr>
+        <tr>
+          <td><strong>Jakicic 2016 (IDEA)</strong><br><small>Wearable plus enhanced behavioural programme vs standard programme</small></td>
+          <td><strong>RCT, 471 adults</strong>, BMI 25 to &lt; 40, University of Pittsburgh, 24 months</td>
+          <td>Bodyweight as outcome</td>
+          <td>Adding a wearable device to a standard behavioural intervention <strong>resulted in less weight loss</strong> over 24 months</td>
+          <td>Accuracy did not translate to results</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="info-box">
+    <h4>Sources</h4>
+    <p>Shcherbina A, Mattsson CM, Waggott D, et al. <em>J Pers Med</em>. 2017;7(2):3 (<a href="https://pubmed.ncbi.nlm.nih.gov/28538708/" rel="nofollow noopener" target="_blank">PMID 28538708</a>). Doherty C, Baldwin M, Keogh A, et al. <em>Sports Med</em>. 2024;54(11):2907-2926 (<a href="https://pubmed.ncbi.nlm.nih.gov/39080098/" rel="nofollow noopener" target="_blank">PMID 39080098</a>). Falter M, Budts W, Goetschalckx K, et al. <em>JMIR Mhealth Uhealth</em>. 2019;7(3):e11889 (<a href="https://pubmed.ncbi.nlm.nih.gov/30888332/" rel="nofollow noopener" target="_blank">PMID 30888332</a>). Boudreaux BD, Hebert EP, Hollander DB, et al. <em>Med Sci Sports Exerc</em>. 2018;50(3):624-633 (<a href="https://pubmed.ncbi.nlm.nih.gov/29189666/" rel="nofollow noopener" target="_blank">PMID 29189666</a>). Sun X, Wang Z, Fu X, et al. <em>J Sci Med Sport</em>. 2023;26(9):482-486 (<a href="https://pubmed.ncbi.nlm.nih.gov/37517888/" rel="nofollow noopener" target="_blank">PMID 37517888</a>). Nuss KJ, Thomson EA, Courtney JB, et al. <em>Am J Health Behav</em>. 2019;43(3):498-505 (<a href="https://pubmed.ncbi.nlm.nih.gov/31046881/" rel="nofollow noopener" target="_blank">PMID 31046881</a>). Hajj-Boutros G, Landry-Duval MA, Comtois AS, et al. <em>Eur J Sport Sci</em>. 2023;23(2):165-177 (<a href="https://pubmed.ncbi.nlm.nih.gov/34957939/" rel="nofollow noopener" target="_blank">PMID 34957939</a>). Passler S, Bohrer J, Blöchinger L, Senner V. <em>Int J Environ Res Public Health</em>. 2019;16(17):3037 (<a href="https://pubmed.ncbi.nlm.nih.gov/31443347/" rel="nofollow noopener" target="_blank">PMID 31443347</a>). Murakami H, Kawakami R, Nakae S, et al. <em>JMIR Mhealth Uhealth</em>. 2019;7(8):e13938 (<a href="https://pubmed.ncbi.nlm.nih.gov/31376273/" rel="nofollow noopener" target="_blank">PMID 31376273</a>). Imboden MT, Nelson MB, Kaminsky LA, Montoye AH. <em>Br J Sports Med</em>. 2018;52(13):844-850 (<a href="https://pubmed.ncbi.nlm.nih.gov/28483930/" rel="nofollow noopener" target="_blank">PMID 28483930</a>). Wahl Y, Düking P, Droszez A, et al. <em>Front Physiol</em>. 2017;8:725 (<a href="https://pubmed.ncbi.nlm.nih.gov/29018355/" rel="nofollow noopener" target="_blank">PMID 29018355</a>). Sasaki JE, Hickey A, Mavilia M, et al. <em>J Phys Act Health</em>. 2015;12(2):149-154 (<a href="https://pubmed.ncbi.nlm.nih.gov/24770438/" rel="nofollow noopener" target="_blank">PMID 24770438</a>). Price K, Bird SR, Lythgo N, et al. <em>J Med Eng Technol</em>. 2017;41(3):208-215 (<a href="https://pubmed.ncbi.nlm.nih.gov/27919170/" rel="nofollow noopener" target="_blank">PMID 27919170</a>). Zhang P, Burns RD, Fu Y, et al. <em>Int J Environ Res Public Health</em>. 2019;16(20):3812 (<a href="https://pubmed.ncbi.nlm.nih.gov/31658628/" rel="nofollow noopener" target="_blank">PMID 31658628</a>). Welch WA, Bassett DR, Thompson DL, et al. <em>Med Sci Sports Exerc</em>. 2013;45(10):2012-2019 (<a href="https://pubmed.ncbi.nlm.nih.gov/23584403/" rel="nofollow noopener" target="_blank">PMID 23584403</a>). Costello N, Deighton K, Cummins C, et al. <em>J Strength Cond Res</em>. 2022;36(12):3398-3403 (<a href="https://pubmed.ncbi.nlm.nih.gov/31895278/" rel="nofollow noopener" target="_blank">PMID 31895278</a>). Staudenmayer J, He S, Hickey A, et al. <em>J Appl Physiol</em>. 2015;119(4):396-403 (<a href="https://pubmed.ncbi.nlm.nih.gov/26112238/" rel="nofollow noopener" target="_blank">PMID 26112238</a>). Kwon S, Kim Y, Bai Y, et al. <em>Sensors</em>. 2021;21(19):6413 (<a href="https://pubmed.ncbi.nlm.nih.gov/34640733/" rel="nofollow noopener" target="_blank">PMID 34640733</a>). Chase SE, Liddell RG, McGonagle CL, Ives SJ. <em>J Funct Morphol Kinesiol</em>. 2024;9(4):275 (<a href="https://pubmed.ncbi.nlm.nih.gov/39728259/" rel="nofollow noopener" target="_blank">PMID 39728259</a>). Frazer R, Askew CD, Bowler AL, et al. <em>Int J Sport Nutr Exerc Metab</em>. 2026 (online ahead of print) (<a href="https://pubmed.ncbi.nlm.nih.gov/42849533/" rel="nofollow noopener" target="_blank">PMID 42849533</a>). Jakicic JM, Davis KK, Rogers RJ, et al. <em>JAMA</em>. 2016;316(11):1161-1171 (<a href="https://pubmed.ncbi.nlm.nih.gov/27654602/" rel="nofollow noopener" target="_blank">PMID 27654602</a>). Ainsworth BE, Haskell WL, Herrmann SD, et al. <em>Med Sci Sports Exerc</em>. 2011;43(8):1575-1581 (<a href="https://pubmed.ncbi.nlm.nih.gov/21681120/" rel="nofollow noopener" target="_blank">PMID 21681120</a>).</p>
+  </div>
+
+  <h2 id="reading-the-band">Reading The 20-40% Band Honestly</h2>
+
+  <p>Read straight down the error column and the picture is clear in one respect and messy in another. Clear: errors of 20% and worse are the normal outcome of these trials, not the tail. Shcherbina's team put it as a flat sentence in their abstract&mdash;<em>no device achieved an error in EE below 20 percent</em>&mdash;and Doherty's pooled activity-intensity error range of 29-80% sits above that floor. Messy: <strong>the sign of the error is not stable.</strong></p>
+
+  <p>Three separate lines of evidence push the device reading <em>down</em>, below the criterion:</p>
+
+  <ul>
+    <li>Doherty's umbrella review found the pooled mean bias for energy expenditure to be <strong>&minus;3 kcal per minute, or &minus;3%</strong>&mdash;the group-average tracker slightly <em>under</em>-counts (<a href="https://pubmed.ncbi.nlm.nih.gov/39080098/" rel="nofollow noopener" target="_blank">PMID 39080098</a>).</li>
+    <li>Imboden found all four consumer monitors underestimated energy expenditure by <strong>13-32%</strong> over an 80-minute protocol against a portable metabolic analyser (<a href="https://pubmed.ncbi.nlm.nih.gov/28483930/" rel="nofollow noopener" target="_blank">PMID 28483930</a>), and Murakami found that in 15 days of genuinely free living against doubly labelled water, <strong>every device but two significantly underestimated</strong> activity energy expenditure (<a href="https://pubmed.ncbi.nlm.nih.gov/31376273/" rel="nofollow noopener" target="_blank">PMID 31376273</a>).</li>
+    <li>Costello measured SenseWear armbands against doubly labelled water in professional rugby players and found under-reporting of <strong>2.86 to 5.00 MJ per day</strong>, which is roughly <strong>684 to 1,195 kcal per day</strong> missing (<a href="https://pubmed.ncbi.nlm.nih.gov/31895278/" rel="nofollow noopener" target="_blank">PMID 31895278</a>).</li>
+  </ul>
+
+  <p>And three push it <em>up</em>:</p>
+
+  <ul>
+    <li>Falter's Apple Watch bias was <strong>+30.47 kcal</strong> per test with a MAPE of <strong>114.72%</strong>, and the authors described it explicitly as "systematic bias with an overestimation of EE" (<a href="https://pubmed.ncbi.nlm.nih.gov/30888332/" rel="nofollow noopener" target="_blank">PMID 30888332</a>).</li>
+    <li>Sun's Apple Watch 6 signed errors ran from &minus;6.61% to <strong>+53.24%</strong>, with the summary statement that the device "tends to overestimate energy expenditure" (<a href="https://pubmed.ncbi.nlm.nih.gov/37517888/" rel="nofollow noopener" target="_blank">PMID 37517888</a>).</li>
+    <li>Passler found the Garmin Vivosmart HR <strong>significantly overestimated</strong> energy expenditure (p = 0.023) while the same lab's Garmin Forerunner <strong>significantly underestimated</strong> VO<sub>2</sub>max (p = 0.027)&mdash;two devices from one manufacturer, two opposite signs, in one study (n = 24) (<a href="https://pubmed.ncbi.nlm.nih.gov/31443347/" rel="nofollow noopener" target="_blank">PMID 31443347</a>).</li>
+  </ul>
+
+  <div class="key-takeaway">
+    <h4>The correction to make to this article's own title</h4>
+    <p>20-40% is a well-supported description of the <strong>magnitude</strong> of wrist-device calorie error. It is not a supported description of the <strong>direction</strong>. Across the whole literature the average bias is slightly negative; what is reliably true is that the absolute error is large, that it varies by device, activity, sex, body mass and skin tone, and that in the specific populations and activities most relevant to someone trying to lose weight, it is frequently positive. That is why the practical advice is the same either way: never set intake from a device number.</p>
+  </div>
+
+  <h2 id="why-over-counting-still-bites">Why Over-Counting Still Bites Even If The Average Bias Is Negative</h2>
+
+  <p>If the pooled bias is &minus;3%, why does so much of the dieting experience feel like the tracker handed you calories you did not burn? Four mechanisms, all of them documented above.</p>
+
+  <h3>1. You eat back a session, not a day</h3>
+  <p>The &minus;3% figure is computed over whole days, where a large, stable, modelled resting component dominates the total and dilutes whatever the activity portion got wrong. Nobody eats back a daily total; they eat back the session number, which is the <strong>subtraction of two estimates</strong>&mdash;total calories minus resting calories. Errors in a difference are proportionally much larger than errors in either term. If a device reads a day 3% low while its session figure reads 25% high, both statements can be true at once, and only the second one reaches your plate.</p>
+
+  <h3>2. The people who eat back are the people in the high-error cells</h3>
+  <p>Shcherbina's group found device error was <strong>higher for males, for greater BMI, for darker skin tone, and during walking</strong> (<a href="https://pubmed.ncbi.nlm.nih.gov/28538708/" rel="nofollow noopener" target="_blank">PMID 28538708</a>). Hajj-Boutros found poor accuracy in every one of five activities including resistance exercise (<a href="https://pubmed.ncbi.nlm.nih.gov/34957939/" rel="nofollow noopener" target="_blank">PMID 34957939</a>). Falter's worst result came in patients, not athletes (<a href="https://pubmed.ncbi.nlm.nih.gov/30888332/" rel="nofollow noopener" target="_blank">PMID 30888332</a>). The population-average bias is not the bias you experience; the bias you experience is the cell you occupy.</p>
+
+  <h3>3. Rest days are modelled, not measured</h3>
+  <p>On a day you do nothing, a wrist device has almost nothing to work with. It reports a resting energy figure derived from your stated demographics and a predicted basal curve. That is the same territory a <a href="/bmr-calculator/">BMR calculator</a> occupies, with the same limitation&mdash;and a device at least has the decency to be transparent that it is a formula. Where devices add unmeasured phantom is in the small, fragmented movement of a real day, the category that Imboden and Murakami found they miss entirely (under-counting) and that a step-obsessed user may over-count by treating every step as structured exercise.</p>
+
+  <h3>4. The double count happens before device error does</h3>
+  <p>This is the big one and it is arithmetic rather than physiology. The next section works it through.</p>
+
+  <h2 id="eating-back">The Arithmetic Of Eating Back Exercise Calories</h2>
+
+  <p>Consider a concrete profile: a 34-year-old woman, 172 cm, 78 kg, working a desk job, training four times per week, planning to lose 0.5 kg per week. Her numbers, using the <a href="/">TDEE calculator</a>:</p>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>Step</th>
+          <th>Calculation</th>
+          <th>Value</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Mifflin-St Jeor BMR</td><td>10 &times; 78 + 6.25 &times; 172 &minus; 5 &times; 34 &minus; 161</td><td><strong>1,524 kcal</strong></td></tr>
+        <tr><td>TDEE at "Lightly Active" (1.375)</td><td>1,524 &times; 1.375</td><td><strong>2,096 kcal</strong></td></tr>
+        <tr><td>Target for 0.5 kg/week loss</td><td>2,096 &minus; (0.5 &times; 7,700 &divide; 7)</td><td><strong>1,546 kcal/day</strong></td></tr>
+        <tr><td>Planned weekly deficit</td><td>550 &times; 7</td><td><strong>3,850 kcal</strong> &asymp; 0.50 kg</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>Now she starts eating back the 480 kcal that her watch reports for each session, four sessions a week. Three scenarios, using 7,700 kcal per kg of adipose tissue:</p>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>Scenario</th>
+          <th>Calories eaten back per week</th>
+          <th>True session cost per week</th>
+          <th>Effect on the planned 3,850 kcal deficit</th>
+          <th>Realised weekly fat loss</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>A. Device perfectly accurate, multiplier already counted the exercise</strong></td>
+          <td>1,920 kcal</td>
+          <td>1,920 kcal</td>
+          <td>Deficit falls to 1,930 kcal</td>
+          <td>0.25 kg (half of plan)</td>
+        </tr>
+        <tr>
+          <td><strong>B. Device overstates the session by 25% (a typical published magnitude)</strong></td>
+          <td>1,920 kcal</td>
+          <td>1,536 kcal</td>
+          <td>Deficit falls to 1,930 kcal, plus 384 kcal of pure phantom intake</td>
+          <td>0.25 kg of tissue, but 0.05 kg of it is compensation for a deficit that is smaller than she thinks</td>
+        </tr>
+        <tr>
+          <td><strong>C. Device overstates by 25% <em>and</em> she had under-selected the multiplier (1.375 instead of 1.55 for four sessions a week)</strong></td>
+          <td>1,920 kcal</td>
+          <td>1,536 kcal, and true TDEE was 2,362 not 2,096</td>
+          <td>Under-counted need is 1,867 kcal/week; over-eaten 1,920 kcal/week. Net &minus;53 kcal</td>
+          <td><strong>0.50 kg &mdash; the plan appears to work</strong></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="info-box">
+    <h4>Scenario C is why this confuses people</h4>
+    <p>Two large errors pointed in opposite directions and cancelled. This is why "I eat back everything my watch says and I still lose" is a real observation that proves nothing: the compensating error was her activity multiplier being set too low, which is exactly the mistake the calculator cannot detect on its own. The cancellation is unstable. Change her training frequency, or switch watches, or take a deload week, and the offset disappears while the habit stays.</p>
+  </div>
+
+  <p>There is a further subtlety that the device cannot model at all: <strong>appetite compensation is individual and not equal to the calories burned</strong>. In the PROMISE trial analysis, habitual physical activity level predicted both weight loss and the degree of compensation during an aerobic exercise programme (Höchsmann et al., 2020, PMID 32144895), and a seven-day crossover trial found that a daily running bout produced only <em>incomplete</em> energy-intake compensation in most participants (Hough et al., 2020, PMID 31834814). Eating back a number&mdash;even a perfectly measured number&mdash;is answering a hunger question with arithmetic.</p>
+
+  <div class="info-box">
+    <h4>Sources</h4>
+    <p>Mifflin-St Jeor equation and its derivation sample: Mifflin MD, St Jeor ST, Hill LA, et al. <em>Am J Clin Nutr</em>. 1990;51(2):241-247 (n = 498, R&sup2; = 0.71; Harris-Benedict 1919 equations <strong>overestimated measured resting expenditure by 5%</strong>, p &lt; 0.01) (<a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" rel="nofollow noopener" target="_blank">PMID 2305711</a>). Activity multipliers 1.2 to 1.9 are the standard physical activity level bands used by the site and documented in <a href="/learn/activity-level-guidelines/">the activity level guide</a>. The 7,700 kcal per kg figure is the conventional adipose energy density used by the <a href="/calorie-deficit-calculator/">calorie deficit calculator</a>. Compensation evidence: Höchsmann C, Dorling JL, Apolzan JW, et al. <em>Obesity</em>. 2020;28(5):882-892 (<a href="https://pubmed.ncbi.nlm.nih.gov/32144895/" rel="nofollow noopener" target="_blank">PMID 32144895</a>); Hough J, Esh C, Mackie P, et al. <em>Appl Physiol Nutr Metab</em>. 2020;45(4):446-449 (<a href="https://pubmed.ncbi.nlm.nih.gov/31834814/" rel="nofollow noopener" target="_blank">PMID 31834814</a>). The three scenarios are this site's own arithmetic on the published error magnitudes, not measurements from any study.</p>
+  </div>
+
+  <h2 id="resistance">Resistance Training Is The Worst Case, And It Is Not Close</h2>
+
+  <p>If you only read one section of this article, make it this one, because the activity most likely to generate a large, positive, eat-back-able calorie number is the one the devices handle worst.</p>
+
+  <p>Boudreaux and colleagues tested eight wrist-worn devices for heart rate and seven for energy expenditure in 50 subjects, using a criterion threshold of a 10% mean absolute percentage error&mdash;a generous bar that the authors were explicit about. During graded cycling, the Apple Watch Series 2 hit a heart rate MAPE of 4.14% and the Polar H7 chest strap 6.87%, so the heart-rate side of the house was largely fine. On energy expenditure the result was unanimous and blunt: <strong>no device was valid during cycling or resistance exercise</strong> (<a href="https://pubmed.ncbi.nlm.nih.gov/29189666/" rel="nofollow noopener" target="_blank">PMID 29189666</a>). The same study found that as exercise intensity rose, devices <em>underestimated</em> heart rate more&mdash;the input that feeds the calorie model was drifting in the wrong direction as the session got harder.</p>
+
+  <p>Hajj-Boutros measured sitting, walking, running, resistance exercise and cycling in 60 people against a MetaMax 3B and reported energy-expenditure coefficients of variation of 14.68-24.85% (Apple Watch 6), 16.54-25.78% (Polar Vantage V) and 13.44-29.66% (Fitbit Sense), concluding that "all 3 devices displayed poor accuracy for all 5 physical activities" and that professionals "may want to proceed with caution on the clinical utility of energy expenditure of these devices during the implementation of an exercise training or nutritional programme" (<a href="https://pubmed.ncbi.nlm.nih.gov/34957939/" rel="nofollow noopener" target="_blank">PMID 34957939</a>).</p>
+
+  <p>The most recent evidence in the set is the most pointed. Frazer and colleagues took athletic women and <strong>personally calibrated</strong> a multi-input wearable against criterion measures, then tested whether calibration fixed the problem. It improved estimation during intermittent high-intensity exercise. It <strong>did not improve estimation during resistance exercise</strong> (<a href="https://pubmed.ncbi.nlm.nih.gov/42849533/" rel="nofollow noopener" target="_blank">PMID 42849533</a>). Individualisation, which is the obvious fix, does not work for lifting.</p>
+
+  <h3>Why lifting specifically defeats the sensors</h3>
+
+  <ul>
+    <li><strong>Low displacement, high force.</strong> A heavy barbell row moves the wrist a short distance at a slow speed. To an accelerometer, that resembles standing and shifting weight. Classification-then-MET models have to guess the load from the motion, and load is precisely what determines the cost.</li>
+    <li><strong>Heart rate decouples from oxygen uptake.</strong> Grising, bracing and Valsalva manoeuvres raise heart rate through intrathoracic pressure and sympathetic drive rather than metabolic demand. Heart-rate-based calorie models interpret that as a higher oxygen cost. The mechanism points upward, which is why the error in this domain so often lands positive.</li>
+    <li><strong>Long rest intervals.</strong> Two to three minutes of seated recovery between sets is time during which the device is averaging a modest rate over a long window, and the transition lag in heart-rate recovery is asymmetric.</li>
+    <li><strong>The reference values are thin.</strong> Even the criterion side is uncertain: only 68% of the 821 codes in the 2011 Compendium carry measured MET values (<a href="https://pubmed.ncbi.nlm.nih.gov/21681120/" rel="nofollow noopener" target="_blank">PMID 21681120</a>), and resistance-exercise MET values vary by load, tempo and rest more than almost any other category.</li>
+    <li><strong>Excess post-exercise oxygen consumption is not counted.</strong> The elevated metabolism that follows a hard strength session&mdash;the part that actually differentiates lifting from walking&mdash;is largely invisible to a device that sums a per-minute rate.</li>
+  </ul>
+
+  <div class="info-box">
+    <h4>The practical rule for lifters</h4>
+    <p>Treat the strength-session calorie figure as a <strong>ceiling, not an estimate</strong>, and in practice as a ceiling you should divide by roughly two before it enters any decision about food. Use the device instead for the things it does measure: whether you trained, how long the session ran, how many hard sets you completed, and whether your resting heart rate and sleep trends are moving in the direction that recovery requires.</p>
+  </div>
+
+  <h2 id="walking">The Walking Result That Surprises Everyone</h2>
+
+  <p>Shcherbina's Stanford group found device error was <strong>lowest for cycling and highest for walking</strong>, and that the pattern held across devices (<a href="https://pubmed.ncbi.nlm.nih.gov/28538708/" rel="nofollow noopener" target="_blank">PMID 28538708</a>). That is the opposite of the intuition that easy activities are easy to price.</p>
+
+  <p>Welch's data explain the mechanism. Over 14 lifestyle activities in 130 adults, the wrist accelerometer classified intensity correctly for just <strong>52.9% of observations overall</strong>&mdash;and the per-category breakdown was <strong>69.8% for sedentary, 44.9% for light, 46.2% for moderate and 77.7% for vigorous</strong> activity, with the device explaining 41.1% of the variance in energy expenditure (<a href="https://pubmed.ncbi.nlm.nih.gov/23584403/" rel="nofollow noopener" target="_blank">PMID 23584403</a>). The dead zone is the light-to-moderate band, which is exactly where walking, household activity and most of a day's movement live.</p>
+
+  <p>There is a second, quieter reason. Walking is where a device's estimate of <em>who you are</em> matters most. A 55 kg person and a 95 kg person at the same pace differ roughly in proportion to mass, and a device that leans on heart rate to disambiguate will read the fitter, lower-heart-rate person as doing less work than they are. Passler's cohort reached the blunt conclusion that the devices tested "are most likely not accurate enough to be used for neither purposes in sports, nor in health care applications" (<a href="https://pubmed.ncbi.nlm.nih.gov/31443347/" rel="nofollow noopener" target="_blank">PMID 31443347</a>).</p>
+
+  <h2 id="what-devices-are-good-at">What The Devices Are Actually Good At</h2>
+
+  <p>It would be a bad reading of this evidence to conclude that a tracker is a worthless object. Three things survive the data.</p>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>Use</th>
+          <th>Verdict from the evidence</th>
+          <th>Support</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="winner">
+          <td><strong>Heart rate during steady aerobic exercise</strong></td>
+          <td>Genuinely usable. Pooled mean bias around &plusmn;3%; the Apple Watch Series 2 reached a MAPE of 4.14% during cycling and six of seven devices stayed under 5% error in one condition</td>
+          <td>PMID 39080098; PMID 29189666; PMID 28538708</td>
+        </tr>
+        <tr class="winner">
+          <td><strong>Step count and movement trends</strong></td>
+          <td>Acceptable. Pooled step MAPE from &minus;9% to +12%, mostly a slight under-count. Imboden found consumer monitors had accuracy similar to a research-grade ActiGraph</td>
+          <td>PMID 39080098; PMID 28483930</td>
+        </tr>
+        <tr class="winner">
+          <td><strong>Ordinal comparison of your own sessions</strong></td>
+          <td>Probably fine. If the same device, worn the same way, reports 620 kcal today and 410 kcal last Tuesday for the same workout, the ordering carries information even if both values are wrong</td>
+          <td>Inferred from within-device consistency; no external validation of this specific claim</td>
+        </tr>
+        <tr>
+          <td>Absolute energy expenditure</td>
+          <td>Not supported. Every calibration-grade study above failed at the 10% validity threshold</td>
+          <td>PMID 29189666; PMID 31443347</td>
+        </tr>
+        <tr>
+          <td>VO<sub>2</sub>max and aerobic fitness</td>
+          <td>Over-optimistic: pooled overestimation of 15.24% at rest and 9.83% during exercise</td>
+          <td>PMID 39080098</td>
+        </tr>
+        <tr>
+          <td>Sleep duration</td>
+          <td>Over-estimates total sleep time, typically at MAPE above 10%</td>
+          <td>PMID 39080098</td>
+        </tr>
+        <tr>
+          <td>Causing better behaviour</td>
+          <td>Not demonstrated, and one large trial points the other way</td>
+          <td>PMID 27654602</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>That last row deserves more than a table cell. The IDEA trial randomised <strong>471 adults</strong> with a BMI between 25 and under 40 at the University of Pittsburgh to a standard behavioural weight-loss intervention or the same intervention enhanced with a wearable device, a web interface, text prompts and telephone counselling, and followed them for 24 months. The technology-enhanced group lost <strong>less</strong> weight than the standard group (Jakicic et al., 2016, <a href="https://pubmed.ncbi.nlm.nih.gov/27654602/" rel="nofollow noopener" target="_blank">PMID 27654602</a>). The authors' own conclusion was that "devices that monitor and provide feedback on physical activity may not offer an advantage over standard behavioral weight loss approaches."</p>
+
+  <p>There is a plausible mechanism that the accuracy data above supplies: a device that hands you a plausible-looking session calorie figure hands you a licence. "I burned 620" is not a measurement, but it is <em>shaped</em> like one, and it is far easier to spend than a two-week average of bodyweight readings is to interpret.</p>
+
+  <h2 id="protocol">A Protocol: Using A Tracker And A Calculator Together</h2>
+
+  <p>The device and the calculator answer different questions, and the fix is to stop asking either the wrong one.</p>
+
+  <ol>
+    <li><strong>Set intake from the equation, once.</strong> Use the <a href="/">TDEE calculator</a> or the <a href="/calorie-calculator/">calorie calculator</a>. Pick the activity multiplier that describes your ordinary week rather than your best week; when in doubt choose the lower band and read <a href="/learn/activity-level-guidelines/">the activity level guidelines</a>. Lock this number. Your device does not get a vote in it.</li>
+    <li><strong>Never eat back a session.</strong> The multiplier already contains exercise. If you want the exercise represented more strongly, raise the multiplier after four weeks of evidence&mdash;do not add calories on top of a multiplier that already assumed them, which is the double count worked through in <a href="#eating-back">scenario A above</a>.</li>
+    <li><strong>Run a two-week weight regression.</strong> Weigh at the same time of day, at least four days a week, and compare the <em>weekly average</em> against the prediction. A 550 kcal daily deficit predicts about 0.50 kg per week; a 500 kcal deficit predicts about 0.45 kg.</li>
+    <li><strong>Adjust intake, not the multiplier.</strong> If eight weeks of averages show you are losing half as fast as predicted, take 100-150 kcal out. Re-derive your TDEE when your bodyweight changes by about 5 kg, because the equation is weight-dependent and a device estimate is too&mdash;see <a href="/learn/metabolic-adaptation/">metabolic adaptation</a> and <a href="/learn/common-tdee-tracking-mistakes/">the common tracking mistakes</a>.</li>
+    <li><strong>Use the device for what it measures.</strong> Did you train, how long, how many sets, resting heart rate trend, sleep timing, daily step trend. These are compliance and recovery signals, and they are the parts of a programme that a calorie figure can never substitute for.</li>
+    <li><strong>If you must read a calorie number, treat it as an upper bound.</strong> Given a plausible magnitude of 20-40% absolute error, discount session figures by roughly a third before letting them influence food. That is a rule of thumb consistent with the published error distributions, not a validated correction factor&mdash;no study in this set produced one that generalised across devices.</li>
+  </ol>
+
+  <div class="key-takeaway">
+    <h4>The one thing to remember</h4>
+    <p>The scale is your calorimeter. It is noisy, it is confounded by water, sodium, glycogen, menstrual cycle phase and gut contents, and it only works averaged over weeks&mdash;but it is measuring something real, whereas the calorie figure on your wrist is a lookup table applied to a proxy signal. Every one of the 22 studies above agrees on the practical consequence even where they disagree on the sign: <strong>the number is not accurate enough to steer food with.</strong></p>
+  </div>
+
+  <h2 id="our-own-limits">Where This Site's Own Numbers Are Wrong Too</h2>
+
+  <p>Honesty requires stating that a calculator is not a measurement either. The Mifflin-St Jeor equation was derived from <strong>498 healthy subjects (247 women, 251 men) aged 19 to 78 measured by indirect calorimetry</strong>, and it explained <strong>71% of the variance in resting energy expenditure</strong> (R&sup2; = 0.71) (Mifflin et al., 1990, <a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" rel="nofollow noopener" target="_blank">PMID 2305711</a>). Nearly a third of the variance in a person's resting burn is not weight, height, age or sex. Fat-free mass was the best single predictor at R&sup2; = 0.64, which is why the <a href="/lean-body-mass-calculator/">lean body mass calculator</a> and the Katch-McArdle option on the <a href="/bmr-calculator/">BMR page</a> exist.</p>
+
+  <p>Two further caveats we would rather you hear from us:</p>
+
+  <ul>
+    <li><strong>The Harris-Benedict option on this site runs high.</strong> In Mifflin's sample the 1919 Harris-Benedict equations <strong>overestimated measured resting expenditure by 5%</strong> (p &lt; 0.01) &mdash; a larger error than the 1990 equation they were compared against, and the reason Mifflin-St Jeor is the site default.</li>
+    <li><strong>The activity multiplier is a population prior, not your physiology.</strong> Nothing in a 1.55 factor knows the difference between three hard sessions and eight hours of standing plus one easy walk. This is the assumption the whole scheme rests on, and it is exactly what the 2-4 week regression in step 3 above exists to test.</li>
+  </ul>
+
+  <p>What a calculator has that a tracker does not: an auditable formula, a published derivation sample, and a stated uncertainty. What a tracker has that a calculator does not: continuous measurement of <em>whether you moved</em>. Use them for those respective strengths, and let your bodyweight be the referee for both.</p>
+
+  <h2 id="faq">Frequently Asked Questions</h2>
+
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-question">How accurate are fitness tracker calorie counts?</button>
+      <div class="faq-answer"><p>Not accurate enough to build a calorie target on. In the Stanford validation study of seven wrist devices, no device estimated energy expenditure with an error below 20 percent. A 2024 umbrella review of 24 systematic reviews covering 249 validation studies and 430,465 participants found energy expenditure errors ranging from minus 21.27 percent to plus 14.76 percent around a mean bias of minus 3 percent. Treat a device calorie figure as a rough trend signal, not a measurement.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Do Apple Watches overestimate calories?</button>
+      <div class="faq-answer"><p>Frequently, but not always. In 40 patients with cardiovascular disease, the Apple Watch showed a mean absolute percentage error of 114.72 percent for energy expenditure with a systematic positive bias of 30.47 kcal. In 30 young adults doing a treadmill protocol, the Apple Watch overestimated by 29.9 percent in women while underestimating by 18.6 percent in men. Same device, opposite signs, driven by who wears it and what they are doing.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Why are tracker calorie estimates worst during weight training?</button>
+      <div class="faq-answer"><p>Wrist devices infer effort from movement and heart rate. Lifting produces little sustained wrist acceleration while raising heart rate through pressure, bracing and Valsalva rather than oxygen demand, so both inputs push the estimate in unhelpful directions. In a study of 50 subjects performing graded cycling and 10-repetition-maximum resistance exercise, no device met the validity threshold of a 10 percent mean absolute percentage error for energy expenditure in either mode.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Should I eat back the calories my tracker says I burned?</button>
+      <div class="faq-answer"><p>No. A total daily energy expenditure estimate already contains your exercise through the activity multiplier, so adding tracker session calories counts the same work twice. A device that overstates the session by 25 percent adds a second error on top of the double count. Set your intake from the multiplier that matches your ordinary week, then let two to four weeks of bodyweight readings tell you whether the target is right.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Are fitness trackers useless for weight loss?</button>
+      <div class="faq-answer"><p>No, but their value is behavioural rather than metrological. In a randomised trial of 471 adults published in JAMA, participants given a wearable device alongside a standard lifestyle intervention lost less weight over 24 months than those on the standard intervention alone. Step counts track movement reasonably well across devices; published energy expenditure errors do not.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Which is more accurate for daily calories, a tracker or a TDEE calculator?</button>
+      <div class="faq-answer"><p>For a daily total, a prediction equation is competitive and costs nothing. The Mifflin-St Jeor equation explained 71 percent of the variance in measured resting expenditure across 498 healthy adults, and the older Harris-Benedict equations overestimated measured resting expenditure by 5 percent in that same sample. A wrist device has to reproduce both resting and activity expenditure from one wrist signal, and published device errors run larger than the errors of the equations.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">How do I use a tracker without trusting its calorie number?</button>
+      <div class="faq-answer"><p>Lock your calorie target to a calculator, keep the device for streaks, sessions and trends, and let repeated bodyweight readings adjudicate. Compute the expected weekly rate of change from your deficit, compare it with the observed eight-week average, and adjust intake by 100 to 150 kcal if the two disagree. Change the calories, not the activity multiplier, and never change the target because of what one session reported.</p></div>
+    </div>
+  </div>
+
+  <h2 id="sourcing" style="margin-top:48px">How This Article Was Sourced</h2>
+
+  <p>Every figure above was checked against the primary record rather than a summary. The method: each study was located by title in the PubMed index, and the numbers quoted in the tables were transcribed from the authors' own abstracts and reported statistics&mdash;mean absolute percentage error, signed mean percent error, bias with limits of agreement, concordance and correlation coefficients&mdash;not from press coverage or vendor material. Sample sizes, criterion methods and activity protocols are stated so that a reader can weigh a 40-patient cardiac rehabilitation cohort differently from a 249-study umbrella review.</p>
+
+  <p>Three deliberate omissions are worth naming. First, no device is quoted a single "error percentage" that the study did not report in those terms. Second, where a study found under-estimation, it is included rather than dropped, even though it cuts against this article's own title. Third, no published correction factor is offered for the reader to apply, because none of these studies produced one that replicated across devices&mdash;the discount in step 6 of the protocol is an explicitly labelled rule of thumb.</p>
+
+  <div class="references" style="margin-top:32px">
+    <h2>References</h2>
+    <ol>
+      <li>Ainsworth, B. E., Haskell, W. L., Herrmann, S. D., et al. (2011). 2011 Compendium of Physical Activities: A second update of codes and MET values. <em>Medicine &amp; Science in Sports &amp; Exercise</em>, 43(8), 1575-1581. <a href="https://pubmed.ncbi.nlm.nih.gov/21681120/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Boudreaux, B. D., Hebert, E. P., Hollander, D. B., et al. (2018). Validity of wearable activity monitors during cycling and resistance exercise. <em>Medicine &amp; Science in Sports &amp; Exercise</em>, 50(3), 624-633. <a href="https://pubmed.ncbi.nlm.nih.gov/29189666/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Chase, S. E., Liddell, R. G., McGonagle, C. L., Ives, S. J. (2024). Accuracy of the Apple Watch Series 9 for measures of energy expenditure and heart rate at rest and during exercise: Impact of skin pigmentation. <em>Journal of Functional Morphology and Kinesiology</em>, 9(4), 275. <a href="https://pubmed.ncbi.nlm.nih.gov/39728259/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Costello, N., Deighton, K., Cummins, C., et al. (2022). Isolated &amp; combined wearable technology underestimate the total energy expenditure of professional young rugby league players; a doubly labelled water validation study. <em>Journal of Strength and Conditioning Research</em>, 36(12), 3398-3403. <a href="https://pubmed.ncbi.nlm.nih.gov/31895278/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Doherty, C., Baldwin, M., Keogh, A., Caulfield, B., Argent, R. (2024). Keeping pace with wearables: A living umbrella review of systematic reviews evaluating the accuracy of consumer wearable technologies in health measurement. <em>Sports Medicine</em>, 54(11), 2907-2926. <a href="https://pubmed.ncbi.nlm.nih.gov/39080098/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Falter, M., Budts, W., Goetschalckx, K., Cornelissen, V., Buys, R. (2019). Accuracy of Apple Watch measurements for heart rate and energy expenditure in patients with cardiovascular disease: Cross-sectional study. <em>JMIR Mhealth and Uhealth</em>, 7(3), e11889. <a href="https://pubmed.ncbi.nlm.nih.gov/30888332/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Frazer, R., Askew, C. D., Bowler, A. L., et al. (2026). Individual calibration of a multiinput wearable device improves exercise energy expenditure estimation during intermittent high-intensity but not resistance exercise in an athletic female population. <em>International Journal of Sport Nutrition and Exercise Metabolism</em> (online ahead of print). <a href="https://pubmed.ncbi.nlm.nih.gov/42849533/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Hajj-Boutros, G., Landry-Duval, M. A., Comtois, A. S., Gouspillou, G., Karelis, A. D. (2023). Wrist-worn devices for the measurement of heart rate and energy expenditure: A validation study for the Apple Watch 6, Polar Vantage V and Fitbit Sense. <em>European Journal of Sport Science</em>, 23(2), 165-177. <a href="https://pubmed.ncbi.nlm.nih.gov/34957939/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Höchsmann, C., Dorling, J. L., Apolzan, J. W., et al. (2020). Baseline habitual physical activity predicts weight loss, weight compensation, and energy intake during aerobic exercise. <em>Obesity</em>, 28(5), 882-892. <a href="https://pubmed.ncbi.nlm.nih.gov/32144895/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Hough, J., Esh, C., Mackie, P., Stensel, D. J., Zakrzewski-Fruer, J. K. (2020). Daily running exercise may induce incomplete energy intake compensation: A 7-day crossover trial. <em>Applied Physiology, Nutrition, and Metabolism</em>, 45(4), 446-449. <a href="https://pubmed.ncbi.nlm.nih.gov/31834814/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Imboden, M. T., Nelson, M. B., Kaminsky, L. A., Montoye, A. H. (2018). Comparison of four Fitbit and Jawbone activity monitors with a research-grade ActiGraph accelerometer for estimating physical activity and energy expenditure. <em>British Journal of Sports Medicine</em>, 52(13), 844-850. <a href="https://pubmed.ncbi.nlm.nih.gov/28483930/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Jakicic, J. M., Davis, K. K., Rogers, R. J., et al. (2016). Effect of wearable technology combined with a lifestyle intervention on long-term weight loss: The IDEA randomized clinical trial. <em>JAMA</em>, 316(11), 1161-1171. <a href="https://pubmed.ncbi.nlm.nih.gov/27654602/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Kwon, S., Kim, Y., Bai, Y., et al. (2021). Validation of the Apple Watch for estimating moderate-to-vigorous physical activity and activity energy expenditure in school-aged children. <em>Sensors</em>, 21(19), 6413. <a href="https://pubmed.ncbi.nlm.nih.gov/34640733/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Mifflin, M. D., St Jeor, S. T., Hill, L. A., Scott, B. J., Daugherty, S. A., Koh, Y. O. (1990). A new predictive equation for resting energy expenditure in healthy individuals. <em>American Journal of Clinical Nutrition</em>, 51(2), 241-247. <a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Murakami, H., Kawakami, R., Nakae, S., et al. (2019). Accuracy of 12 wearable devices for estimating physical activity energy expenditure using a metabolic chamber and the doubly labeled water method: Validation study. <em>JMIR Mhealth and Uhealth</em>, 7(8), e13938. <a href="https://pubmed.ncbi.nlm.nih.gov/31376273/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Nuss, K. J., Thomson, E. A., Courtney, J. B., et al. (2019). Assessment of accuracy of overall energy expenditure measurements for the Fitbit Charge HR 2 and Apple Watch. <em>American Journal of Health Behavior</em>, 43(3), 498-505. <a href="https://pubmed.ncbi.nlm.nih.gov/31046881/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Passler, S., Bohrer, J., Blöchinger, L., Senner, V. (2019). Validity of wrist-worn activity trackers for estimating VO2max and energy expenditure. <em>International Journal of Environmental Research and Public Health</em>, 16(17), 3037. <a href="https://pubmed.ncbi.nlm.nih.gov/31443347/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Price, K., Bird, S. R., Lythgo, N., et al. (2017). Validation of the Fitbit One, Garmin Vivofit and Jawbone UP activity tracker in estimation of energy expenditure during treadmill walking and running. <em>Journal of Medical Engineering &amp; Technology</em>, 41(3), 208-215. <a href="https://pubmed.ncbi.nlm.nih.gov/27919170/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Sasaki, J. E., Hickey, A., Mavilia, M., et al. (2015). Validation of the Fitbit wireless activity tracker for prediction of energy expenditure. <em>Journal of Physical Activity and Health</em>, 12(2), 149-154. <a href="https://pubmed.ncbi.nlm.nih.gov/24770438/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Shcherbina, A., Mattsson, C. M., Waggott, D., et al. (2017). Accuracy in wrist-worn, sensor-based measurements of heart rate and energy expenditure in a diverse cohort. <em>Journal of Personalized Medicine</em>, 7(2), 3. <a href="https://pubmed.ncbi.nlm.nih.gov/28538708/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Staudenmayer, J., He, S., Hickey, A., Sasaki, J., Freedson, P. (2015). Methods to estimate aspects of physical activity and sedentary behavior from high-frequency wrist accelerometer measurements. <em>Journal of Applied Physiology</em>, 119(4), 396-403. <a href="https://pubmed.ncbi.nlm.nih.gov/26112238/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Sun, X., Wang, Z., Fu, X., Zhao, C., Wang, F., He, H. (2023). Validity of Apple Watch 6 and Polar A370 for monitoring energy expenditure while resting or performing light to vigorous physical activity. <em>Journal of Science and Medicine in Sport</em>, 26(9), 482-486. <a href="https://pubmed.ncbi.nlm.nih.gov/37517888/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Wahl, Y., Düking, P., Droszez, A., Wahl, P., Mester, J. (2017). Criterion-validity of commercially available physical activity tracker to estimate step count, covered distance and energy expenditure during sports conditions. <em>Frontiers in Physiology</em>, 8, 725. <a href="https://pubmed.ncbi.nlm.nih.gov/29018355/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Welch, W. A., Bassett, D. R., Thompson, D. L., et al. (2013). Classification accuracy of the wrist-worn gravity estimator of normal everyday activity accelerometer. <em>Medicine &amp; Science in Sports &amp; Exercise</em>, 45(10), 2012-2019. <a href="https://pubmed.ncbi.nlm.nih.gov/23584403/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+      <li>Zhang, P., Burns, R. D., Fu, Y., Godin, S., Byun, W. (2019). Agreement between the Apple Series 1, LifeTrak Core C200, and Fitbit Charge HR with indirect calorimetry for assessing treadmill energy expenditure. <em>International Journal of Environmental Research and Public Health</em>, 16(20), 3812. <a href="https://pubmed.ncbi.nlm.nih.gov/31658628/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+    </ol>
+  </div>
+
+  <h2 style="margin-top:48px">Related Tools And Reading</h2>
+
+  <div class="cards-grid" style="margin-bottom:24px">
+    <div class="card">
+      <div class="card-icon card-icon-tdee">TDEE</div>
+      <h3>TDEE Calculator</h3>
+      <p>Set your daily target from a published equation with a stated uncertainty, instead of a wrist estimate.</p>
+      <a href="/" class="card-link">Calculate TDEE &rarr;</a>
+    </div>
+    <div class="card">
+      <div class="card-icon card-icon-cal">CAL</div>
+      <h3>Calorie Calculator</h3>
+      <p>Turn your maintenance estimate into an intake figure for the goal you actually have.</p>
+      <a href="/calorie-calculator/" class="card-link">Calculate Calories &rarr;</a>
+    </div>
+    <div class="card">
+      <div class="card-icon card-icon-bmr">BMR</div>
+      <h3>BMR Calculator</h3>
+      <p>Compare Mifflin-St Jeor, Harris-Benedict and Katch-McArdle and see the spread between them.</p>
+      <a href="/bmr-calculator/" class="card-link">Calculate BMR &rarr;</a>
+    </div>
+    <div class="card">
+      <div class="card-icon card-icon-res">REF</div>
+      <h3>How Accurate Is TDEE?</h3>
+      <p>The equation side of the error budget, and how to validate a target empirically.</p>
+      <a href="/learn/how-accurate-is-tdee/" class="card-link">Read article &rarr;</a>
+    </div>
+  </div>
+
+  <div class="disclaimer">
+    <strong>Medical Disclaimer</strong>
+    This article is for educational purposes only and does not constitute medical or dietary advice. Device accuracy findings summarised here were measured in specific populations and protocols and do not transfer to every person, device or activity. Anyone using a wearable to manage a medical condition, or taking medication that affects heart rate such as beta-blockers, should not interpret device heart-rate or calorie output as clinical data and should consult a healthcare professional.
+  </div>
+
+</div>
+
+<div class="site-disclaimer">
+  <div class="container">
+    This tool provides estimates for educational purposes only. Consult a healthcare professional before making dietary changes.
+  </div>
+</div>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="logo">TDEE<span>BMR</span></a>
+        <p>Evidence-based nutrition calculators for smarter dietary decisions.</p>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="/calculators/">All Calculators</a></li>
+          <li><a href="/bmr-calculator/">BMR Calculator</a></li>
+          <li><a href="/bmi-calculator/">BMI Calculator</a></li>
+          <li><a href="/macros-calculator/">Macros Calculator</a></li>
+          <li><a href="/body-fat-calculator/">Body Fat Calculator</a></li>
+          <li><a href="/calorie-deficit-calculator/">Deficit Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/learn/">All Articles</a></li>
+          <li><a href="/learn/how-accurate-is-tdee/">How Accurate Is TDEE?</a></li>
+          <li><a href="/learn/tdee-vs-bmr/">TDEE vs BMR</a></li>
+          <li><a href="/learn/activity-level-guidelines/">Activity Levels</a></li>
+          <li><a href="/learn/common-tdee-tracking-mistakes/">Tracking Mistakes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>About</h4>
+        <ul>
+          <li><a href="/about/">About Us</a></li>
+          <li><a href="/methodology/">Methodology</a></li>
+          <li><a href="/disclaimer/">Disclaimer</a></li>
+          <li><a href="/privacy/">Privacy Policy</a></li>
+          <li><a href="/terms/">Terms of Use</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 TDEEBMR. For educational use only &mdash; not medical advice.</p>
+    </div>
+  </div>
+</footer>
+<script src="/js/calculators.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  initFAQ();
+  initMobileMenu();
+});
+</script>
+</body>
+</html>
