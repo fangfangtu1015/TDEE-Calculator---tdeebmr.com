@@ -61,7 +61,7 @@
   "specialty": "Nutrition",
   "audience": { "@type": "MedicalAudience", "audienceType": "General public interested in nutrition and fitness" },
   "datePublished": "2026-11-03",
-  "dateModified": "2026-11-30",
+  "dateModified": "2026-12-07",
   "isPartOf": { "@type": "WebSite", "name": "TDEEBMR", "url": "https://tdeebmr.com/" }
 }
 </script>
@@ -76,7 +76,7 @@
       "name": "What is TDEE (Total Daily Energy Expenditure)?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "TDEE represents the total number of calories your body burns in a single day, including all physiological processes and physical activity. It is composed of four components: Basal Metabolic Rate (BMR, 60-75% of total), Thermic Effect of Food (TEF, ~10%), Exercise Activity Thermogenesis (EAT), and Non-Exercise Activity Thermogenesis (NEAT). TDEE is the single most important number for managing your weight, whether your goal is fat loss, muscle gain, or maintenance."
+        "text": "TDEE represents the total number of calories your body burns in a single day, including all physiological processes and physical activity. It is composed of four components: Basal Metabolic Rate (BMR, 60-75% of total), Thermic Effect of Food (TEF, ~10%), Exercise Activity Thermogenesis (EAT), and Non-Exercise Activity Thermogenesis (NEAT). TDEE is a useful starting point for estimating daily energy needs and planning calorie intake. It should be interpreted alongside individual health conditions, activity patterns, and real-world weight trends."
       }
     },
     {
@@ -100,7 +100,7 @@
       "name": "Is a TDEE calculator accurate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "TDEE calculators using the Mifflin-St Jeor equation are accurate within approximately 10% for about 82% of the population, according to a comprehensive review by Frankenfield et al. (2005) published in the Journal of the American Dietetic Association. However, individual variation exists due to genetics, hormonal factors, muscle mass, and non-exercise activity thermogenesis (NEAT). The calculator provides a scientifically grounded starting point; adjust your intake based on actual weight changes tracked over 2-3 weeks for the most reliable results."
+        "text": "TDEE calculators estimate your resting metabolic rate with the Mifflin-St Jeor equation. In one validation study of 337 community-living adults, the estimate fell within 10% of the measured value for 82% of participants (Frankenfield, 2013). That is a finding from one sample, not a guarantee for every person, and it says nothing about how active you are. However, individual variation exists due to genetics, hormonal factors, muscle mass, and non-exercise activity thermogenesis (NEAT). The calculator provides a research-based starting point; adjust your intake based on actual weight changes tracked over 2-3 weeks for the most reliable results."
       }
     },
     {
@@ -108,7 +108,7 @@
       "name": "Which BMR formula should I use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For most people, the Mifflin-St Jeor equation (1990) is the best choice. It is recommended by the Academy of Nutrition and Dietetics as the most accurate predictive equation for resting energy expenditure in the general population. If you know your body fat percentage with reasonable accuracy (from DEXA scan, hydrostatic weighing, or quality calipers), the Katch-McArdle formula may be more precise, particularly if you are very muscular. The Harris-Benedict equation is still widely used but tends to overestimate BMR by about 5% for modern populations."
+        "text": "For most people, the Mifflin-St Jeor equation (1990) is the best choice. An evidence review for the American Dietetic Association rated it the most reliable of the commonly used equations, though that does not make it accurate for everyone. If you know your body fat percentage with reasonable accuracy (from DEXA scan, hydrostatic weighing, or quality calipers), the Katch-McArdle formula is what our calculator switches to. It bases the estimate on lean mass instead of total weight, which is useful if you are very muscular, but the result is only as good as your body fat figure. The Harris-Benedict equation is still widely used. In the 1990 study that introduced Mifflin-St Jeor, the original 1919 version overestimated measured resting energy expenditure by about 5% on average across 498 healthy adults, and a 2013 study of 337 adults found that the revised version also tended to overestimate. Those are averages for the people studied, not a result for every person."
       }
     },
     {
@@ -282,12 +282,12 @@
 
         <div class="concept-cards">
           <div class="concept-card">
-            <div class="cc-title">3,500 kcal &asymp; 1 lb body fat</div>
-            <div class="cc-desc">One pound of adipose tissue stores approximately 3,500 kcal of metabolizable energy &mdash; the basis of all deficit planning</div>
+            <div class="cc-title">The 3,500 kcal rule is an estimate</div>
+            <div class="cc-desc">A rule of thumb from 1958 equates one pound of body weight with about 3,500 kcal. It is an average, not a forecast: weight loss slows as the body gets lighter and adapts</div>
           </div>
           <div class="concept-card">
             <div class="cc-title">500 kcal/day deficit &asymp; 0.45 kg/week</div>
-            <div class="cc-desc">A sustained 500 kcal daily deficit produces roughly 1 lb (0.45 kg) of fat loss per week, or about 2 kg per month</div>
+            <div class="cc-desc">On paper a 500 kcal daily deficit works out at 1 lb (0.45 kg) a week. Real weight loss is usually slower after the first weeks, because you burn fewer calories as you get lighter</div>
           </div>
           <div class="concept-card">
             <div class="cc-title">1.6&ndash;2.2 g/kg protein preserves muscle</div>
@@ -343,7 +343,7 @@
       </div>
       <div class="split-body">
         <p style="max-width:800px">TDEE is the total calories you burn in a day &mdash; at rest, digesting food, exercising, and just moving around. It is the number to eat at if you want to hold your weight, the number to eat below if you want to lose fat, and the number to eat above if you want to gain. Two people of the same weight can have TDEEs a few hundred calories apart, because the equation cannot see your muscle mass, your sleep, or how much you fidget.</p>
-        <p style="max-width:800px">This calculator uses the <strong>Mifflin-St Jeor equation</strong> [<a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" rel="nofollow">1</a>], the same one most clinical dietitians use, then multiplies by an activity factor you pick. Treat the result as a starting point, test it against two to three weeks of real weigh-ins, and adjust by 100&ndash;200 calories if the scale disagrees. For the full activity multiplier table and formula comparison, see <a href="/learn/activity-level-guidelines/">activity levels</a> and <a href="/learn/comparison-of-bmr-formulas/">BMR formulas</a>.</p>
+        <p style="max-width:800px">By default this calculator estimates your resting metabolism with the <strong>Mifflin-St Jeor equation</strong> [<a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" rel="nofollow">1</a>]. If you fill in the optional Body Fat % field, it switches to the <strong>Katch-McArdle equation</strong> instead, and the badge under your result names the formula that produced it. Either way it then multiplies by an activity factor you pick. Treat the result as a starting point, test it against two to three weeks of real weigh-ins, and adjust by 100&ndash;200 calories if the scale disagrees. For the full activity multiplier table and formula comparison, see <a href="/learn/activity-level-guidelines/">activity levels</a> and <a href="/learn/comparison-of-bmr-formulas/">BMR formulas</a>.</p>
         <p style="max-width:800px;font-size:0.9em;color:var(--text-light)">[1] Mifflin MD, et al. <em>Am J Clin Nutr</em>. 1990. <a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" rel="nofollow">PubMed</a></p>
      </div>
     </div>
@@ -425,16 +425,16 @@
     <div class="table-wrapper">
       <table>
         <thead>
-          <tr><th>Formula</th><th>Year</th><th>Input Variables</th><th>Accuracy</th><th>Best For</th></tr>
+          <tr><th>Formula</th><th>Year</th><th>Input Variables</th><th>What validation studies show</th><th>Best For</th></tr>
         </thead>
         <tbody>
-          <tr class="winner"><td><strong>Mifflin-St Jeor</strong></td><td>1990</td><td>Sex, age, weight, height</td><td>~82% within &plusmn;10%</td><td>General population (recommended)</td></tr>
-          <tr><td>Harris-Benedict (Revised)</td><td>1984</td><td>Sex, age, weight, height</td><td>~69% within &plusmn;10%</td><td>Historical reference; tends to overestimate by ~5%</td></tr>
-          <tr><td>Katch-McArdle</td><td>1996</td><td>Lean body mass (requires body fat %)</td><td>~90% within &plusmn;10% (with accurate BF%)</td><td>Athletes and muscular individuals</td></tr>
+          <tr class="winner"><td><strong>Mifflin-St Jeor</strong></td><td>1990</td><td>Sex, age, weight, height</td><td>Within 10% of measured for 82% of 337 adults in one validation study</td><td>Most adults; our default</td></tr>
+          <tr><td>Harris-Benedict (Revised)</td><td>1984</td><td>Sex, age, weight, height</td><td>Tended to overestimate in the same study</td><td>Comparison only</td></tr>
+          <tr><td>Katch-McArdle</td><td>1996</td><td>Lean body mass (requires body fat %)</td><td>No accuracy rate for the general population found in the research we checked</td><td>People who have a measured body fat percentage</td></tr>
         </tbody>
       </table>
     </div>
-    <p style="margin-top:12px">References: Mifflin et al., <em>Am J Clin Nutr</em>, 1990 [<a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" rel="nofollow">PubMed</a>]; Frankenfield et al., <em>J Am Diet Assoc</em>, 2005 [<a href="https://pubmed.ncbi.nlm.nih.gov/15768032/" rel="nofollow">PubMed</a>].</p>
+    <p style="margin-top:12px">References: Mifflin et al., <em>Am J Clin Nutr</em>, 1990 [<a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" rel="nofollow">PubMed</a>]; Frankenfield et al., <em>J Am Diet Assoc</em>, 2005 [<a href="https://pubmed.ncbi.nlm.nih.gov/15883556/" rel="nofollow">PubMed</a>]; Frankenfield, <em>Clin Nutr</em>, 2013 [<a href="https://pubmed.ncbi.nlm.nih.gov/23631843/" rel="nofollow">PubMed</a>].</p>
     <p style="margin-top:8px"><a href="/methodology/">Read our full methodology &rarr;</a></p>
   </div>
 </section>
@@ -475,7 +475,8 @@
     <h2>Cutting and Bulking with TDEE</h2>
     <p style="max-width:800px">The two most common applications of TDEE are cutting (fat loss) and bulking (muscle gain). Both require the same foundational number &mdash; your TDEE &mdash; but apply it in opposite directions. Understanding the science behind each approach helps you set realistic expectations and avoid common pitfalls.</p>
     <h3>The Science of Cutting</h3>
-    <p style="max-width:800px">Fat loss requires a caloric deficit: consuming fewer calories than your TDEE. One pound of adipose tissue stores approximately 3,500 kcal of energy, so a daily deficit of 500 kcal produces roughly 1 lb (0.45 kg) of fat loss per week. However, this relationship is not perfectly linear. As you lose weight, your TDEE decreases because a smaller body requires fewer calories. This is why recalculating every 4&ndash;6 weeks during a cut is essential.</p>
+    <p style="max-width:800px">Fat loss requires a caloric deficit: consuming fewer calories than your TDEE. A widely used rule from 1958 says one pound of body weight holds about 3,500 kcal, so a daily deficit of 500 kcal should produce roughly 1 lb (0.45 kg) of loss per week. That rule is a historical estimate, not a prediction model. Your energy expenditure falls as you lose weight, partly because a smaller body burns fewer calories and partly because metabolism slows beyond what weight loss alone explains, so most people lose less than the rule projects after the first few weeks. This is why recalculating every 4&ndash;6 weeks during a cut, and judging by the scale trend rather than by the rule, matters.</p>
+  <p style="max-width:800px;font-size:0.9em;color:var(--text-light)">Sources for the 3,500 kcal rule: Wishnofsky, M. (1958). Caloric equivalents of gained or lost weight. <em>Am J Clin Nutr</em>, 6(5), 542-546. <a href="https://pubmed.ncbi.nlm.nih.gov/13594881/" rel="nofollow" target="_blank">PubMed</a>; Hall, K. D., et al. (2011). Quantification of the effect of energy imbalance on bodyweight. <em>Lancet</em>, 378(9793), 826-837. <a href="https://pubmed.ncbi.nlm.nih.gov/21872751/" rel="nofollow" target="_blank">PubMed</a></p>
     <p style="max-width:800px">The biggest risk during a cut is losing lean muscle mass alongside fat. Research consistently shows that adequate protein intake (1.6&ndash;2.2 g/kg) combined with resistance training preserves the majority of lean mass even in significant deficits. Aggressive deficits larger than 25% of TDEE increase muscle loss risk and can trigger metabolic adaptation, where your body reduces non-exercise energy expenditure to conserve energy.</p>
     <h3>The Science of Bulking</h3>
     <p style="max-width:800px">Muscle gain requires a caloric surplus: consuming more calories than your TDEE. However, the body can only synthesize a limited amount of new muscle tissue per day, regardless of how much surplus you provide. Research suggests that a modest surplus of 200&ndash;350 kcal/day (approximately +10% of TDEE) is sufficient to maximize muscle protein synthesis in trained individuals. Larger surpluses do not produce more muscle &mdash; they produce more fat.</p>
@@ -500,7 +501,7 @@
     <h3>Mistake 4: Trusting Fitness Tracker Calorie Estimates</h3>
     <p style="max-width:800px">Studies show that wrist-worn fitness trackers can overestimate calorie expenditure by 20-40%, particularly during resistance training and high-intensity intervals. Using these estimates to justify additional food intake is one of the fastest ways to undermine a caloric deficit. If you use a tracker, treat its calorie estimate as an upper bound, not a precise number.</p>
     <h3>Mistake 5: Expecting Perfect Accuracy from a Calculator</h3>
-    <p style="max-width:800px">No equation can predict your exact TDEE. The Mifflin-St Jeor formula is accurate within &plusmn;10% for about 82% of people, which means for a TDEE of 2,500 kcal, the true value could be anywhere from 2,250 to 2,750 kcal. This is not a limitation &mdash; it is a feature. The calculator gives you a scientifically grounded starting point. The real precision comes from tracking your actual results and adjusting based on data, not from finding the "perfect" formula.</p>
+    <p style="max-width:800px">No equation can predict your exact TDEE. In one validation study, the Mifflin-St Jeor formula came within &plusmn;10% of measured resting metabolic rate for 82% of participants. For a result of 2,500 kcal, an error of that size would mean the true value is somewhere from 2,250 to 2,750 kcal. This is not a limitation &mdash; it is a feature. The calculator gives you a research-based starting point. The real precision comes from tracking your actual results and adjusting based on data, not from finding the "perfect" formula.</p>
   </div>
 </section>
 <section>
@@ -541,7 +542,7 @@
     <div class="faq-list">
       <div class="faq-item">
         <button class="faq-question">What is TDEE (Total Daily Energy Expenditure)?</button>
-        <div class="faq-answer"><p>TDEE represents the total number of calories your body burns in a single day, including all physiological processes and physical activity. It is composed of four components: <strong>Basal Metabolic Rate (BMR, 60-75% of total)</strong>, <strong>Thermic Effect of Food (TEF, ~10%)</strong>, <strong>Exercise Activity Thermogenesis (EAT)</strong>, and <strong>Non-Exercise Activity Thermogenesis (NEAT)</strong>. TDEE is the single most important number for managing your weight, whether your goal is fat loss, muscle gain, or maintenance.</p></div>
+        <div class="faq-answer"><p>TDEE represents the total number of calories your body burns in a single day, including all physiological processes and physical activity. It is composed of four components: <strong>Basal Metabolic Rate (BMR, 60-75% of total)</strong>, <strong>Thermic Effect of Food (TEF, ~10%)</strong>, <strong>Exercise Activity Thermogenesis (EAT)</strong>, and <strong>Non-Exercise Activity Thermogenesis (NEAT)</strong>. TDEE is a useful starting point for estimating daily energy needs and planning calorie intake. It should be interpreted alongside individual health conditions, activity patterns, and real-world weight trends.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-question">How is TDEE calculated?</button>
@@ -553,11 +554,11 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">Is a TDEE calculator accurate?</button>
-        <div class="faq-answer"><p>TDEE calculators using the Mifflin-St Jeor equation are accurate within approximately 10% for about 82% of the population, according to a comprehensive review by Frankenfield et al. (2005) published in the Journal of the American Dietetic Association. However, individual variation exists due to genetics, hormonal factors, muscle mass, and non-exercise activity thermogenesis (NEAT). The calculator provides a scientifically grounded starting point; adjust your intake based on actual weight changes tracked over 2-3 weeks for the most reliable results.</p></div>
+        <div class="faq-answer"><p>TDEE calculators estimate your resting metabolic rate with the Mifflin-St Jeor equation. In one validation study of 337 community-living adults, the estimate fell within 10% of the measured value for 82% of participants (Frankenfield, 2013). That is a finding from one sample, not a guarantee for every person, and it says nothing about how active you are. However, individual variation exists due to genetics, hormonal factors, muscle mass, and non-exercise activity thermogenesis (NEAT). The calculator provides a research-based starting point; adjust your intake based on actual weight changes tracked over 2-3 weeks for the most reliable results.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-question">Which BMR formula should I use?</button>
-        <div class="faq-answer"><p>For most people, the <strong>Mifflin-St Jeor equation</strong> (1990) is the best choice. It is recommended by the Academy of Nutrition and Dietetics as the most accurate predictive equation for resting energy expenditure in the general population. If you know your body fat percentage with reasonable accuracy (from DEXA scan, hydrostatic weighing, or quality calipers), the <strong>Katch-McArdle formula</strong> may be more precise, particularly if you are very muscular. The <strong>Harris-Benedict equation</strong> is still widely used but tends to overestimate BMR by about 5% for modern populations.</p></div>
+        <div class="faq-answer"><p>For most people, the <strong>Mifflin-St Jeor equation</strong> (1990) is the best choice. An evidence review for the American Dietetic Association rated it the most reliable of the commonly used equations, though that does not make it accurate for everyone. If you know your body fat percentage with reasonable accuracy (from DEXA scan, hydrostatic weighing, or quality calipers), the <strong>Katch-McArdle formula</strong> is what our calculator switches to. It bases the estimate on lean mass instead of total weight, which is useful if you are very muscular, but the result is only as good as your body fat figure. The <strong>Harris-Benedict equation</strong> is still widely used. In the 1990 study that introduced Mifflin-St Jeor, the original 1919 version overestimated measured resting energy expenditure by about 5% on average across 498 healthy adults, and a 2013 study of 337 adults found that the revised version also tended to overestimate. Those are averages for the people studied, not a result for every person.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-question">Should I eat at my TDEE to maintain weight?</button>
@@ -594,7 +595,7 @@
 <section class="section-alt">
   <div class="container" style="max-width:800px">
     <h2>About TDEEBMR</h2>
-    <p>TDEEBMR provides evidence-based nutrition calculators built on peer-reviewed research. Our primary TDEE calculations use the <strong>Mifflin-St Jeor equation</strong> (1990), recommended by the Academy of Nutrition and Dietetics as the most accurate predictive equation for resting energy expenditure in healthy individuals. Body fat estimates use the <strong>U.S. Navy circumference method</strong> (Hodgdon &amp; Beckett, 1984). Ideal weight calculations reference four established clinical formulas: Devine (1974), Robinson (1983), Miller (1983), and Hamwi (1964).</p>
+    <p>TDEEBMR provides evidence-based nutrition calculators built on peer-reviewed research. Our primary TDEE calculations use the <strong>Mifflin-St Jeor equation</strong> (1990), the weight-based equation an American Dietetic Association evidence review rated most reliable for healthy adults. Body fat estimates use the <strong>U.S. Navy circumference method</strong> (Hodgdon &amp; Beckett, 1984). Ideal weight calculations reference four established clinical formulas: Devine (1974), Robinson (1983), Miller (1983), and Hamwi (1964).</p>
     <p>All tools are designed for educational purposes and are not a substitute for professional medical or nutritional advice. Our methodology is transparent and fully documented. We do not store personal data; all calculations are performed locally in your browser.</p>
     <p><a href="/methodology/">View our complete methodology &rarr;</a> &nbsp; | &nbsp; <a href="/about/">Meet the editorial team &rarr;</a></p>
   </div>
@@ -602,6 +603,7 @@
 
 <div class="site-disclaimer">
   <div class="container">
+<p class="review-line">Reviewed by the TDEEBMR editorial team &middot; Last checked December 7, 2026 &middot; Not medically reviewed &middot; <a href="/editorial-policy/#corrections">Report an error</a></p>
     This tool provides estimates for educational purposes only. Consult a healthcare professional before making dietary changes.
   </div>
 </div>
@@ -638,6 +640,7 @@
         <h4>Company</h4>
         <ul>
           <li><a href="/about/">About Us</a></li>
+          <li><a href="/editorial-policy/">Editorial Policy</a></li>
           <li><a href="/methodology/">Methodology</a></li>
           <li><a href="/disclaimer/">Medical Disclaimer</a></li>
           <li><a href="/privacy/">Privacy Policy</a></li>

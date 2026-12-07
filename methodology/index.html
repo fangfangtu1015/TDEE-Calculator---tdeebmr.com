@@ -44,7 +44,7 @@
     "url": "https://tdeebmr.com/"
   },
   "datePublished": "2026-11-03",
-  "dateModified": "2026-11-08",
+  "dateModified": "2026-12-07",
   "mainEntityOfPage": "https://tdeebmr.com/methodology/"
 }
 </script>
@@ -91,14 +91,14 @@
 <div class="article-content container">
 
   <div class="article-meta">
-    <span>Last updated November 8, 2026</span>
+    <span>Last updated December 7, 2026</span>
   </div>
 
-  <p>At TDEEBMR, transparency is foundational. Every number our calculators produce is derived from published, peer-reviewed scientific equations. This page documents each formula we use, the research supporting it, known limitations, and why we made the methodological choices we did. Our goal is to give you the same quality of estimation that a registered dietitian would use in a clinical setting, freely available in your browser.</p>
+  <p>At TDEEBMR, transparency is foundational. Every number our calculators produce is derived from published, peer-reviewed scientific equations. This page documents each formula we use, the research supporting it, known limitations, and why we made the methodological choices we did. Our goal is to show you exactly how each number is produced, so you can judge for yourself how far to trust it.</p>
 
   <div class="key-takeaway">
     <h4>Key Takeaway</h4>
-    <p>TDEEBMR uses the Mifflin-St Jeor equation as its primary BMR formula because it has been validated as the most accurate predictive equation for resting energy expenditure in the general population. All activity multipliers are based on FAO/WHO/UNU Physical Activity Level (PAL) values.</p>
+    <p>TDEEBMR uses the Mifflin-St Jeor equation as its default BMR formula because an evidence review rated it the most reliable of the commonly used equations. If you enter your body fat percentage in our TDEE calculator, it switches to the Katch-McArdle equation instead. All activity multipliers are based on FAO/WHO/UNU Physical Activity Level (PAL) values.</p>
   </div>
 
   <h2>Basal Metabolic Rate (BMR) Formulas</h2>
@@ -117,9 +117,9 @@
     <strong>Women:</strong> BMR = (10 &times; weight in kg) + (6.25 &times; height in cm) &minus; (5 &times; age in years) &minus; 161</p>
   </div>
 
-  <p>In the original validation study, the Mifflin-St Jeor equation demonstrated significant improvements over the Harris-Benedict equation. A comprehensive review by Frankenfield, Roth-Yousey, Compher, and colleagues (2005), published in the <em>Journal of the American Dietetic Association</em>, analyzed multiple predictive equations against measured resting metabolic rate via indirect calorimetry. Their findings confirmed that the Mifflin-St Jeor equation produced estimates within &plusmn;10% of measured BMR for approximately 82% of individuals, making it the most accurate predictive equation available for the general, non-obese and obese population.</p>
+  <p>In the original validation study, the Mifflin-St Jeor equation demonstrated significant improvements over the Harris-Benedict equation. An evidence review by Frankenfield, Roth-Yousey, and Compher (2005), published in the <em>Journal of the American Dietetic Association</em>, concluded that of the four most commonly used equations, Mifflin-St Jeor was the most likely to predict resting metabolic rate within 10% of the measured value. It also warned that older adults and some ethnic groups were underrepresented in the studies it assessed. A later validation study by Frankenfield (2013) measured resting metabolic rate in 337 community-living adults: 82% of Mifflin-St Jeor estimates fell within 10% of the measured value (87% for non-obese and 75% for obese participants), and the equation showed no systematic bias. We use it as our default because it is well supported and needs only weight, height, age, and sex. That does not make it accurate for everyone.</p>
 
-  <p>The Academy of Nutrition and Dietetics (formerly the American Dietetic Association) has endorsed the Mifflin-St Jeor equation as the preferred method for estimating resting energy expenditure in clinical practice. We use it as our default because it offers the best balance of accuracy, accessibility (it requires only weight, height, age, and sex), and validation across diverse populations.</p>
+  <p>An evidence analysis carried out for the American Dietetic Association (now the Academy of Nutrition and Dietetics) reached the same conclusion in 2005. It is also practical: the equation requires only weight, height, age, and sex.</p>
 
   <h3>Harris-Benedict Equation (1919, Revised 1984)</h3>
 
@@ -133,13 +133,13 @@
     <strong>Women:</strong> BMR = (447.593 + 9.247 &times; weight in kg) + (3.098 &times; height in cm) &minus; (4.330 &times; age in years)</p>
   </div>
 
-  <p>While historically important and still widely referenced, the Harris-Benedict equation is known to overestimate BMR by approximately 5% in modern populations. This overestimation occurs because the original data was collected from a relatively homogenous group of young, lean individuals in the early 20th century, and the revised coefficients still do not fully account for changes in body composition, lifestyle, and demographics seen in contemporary populations. The Frankenfield (2005) review found that only approximately 69% of individuals fell within &plusmn;10% of measured BMR when using the revised Harris-Benedict equation, compared to 82% for Mifflin-St Jeor.</p>
+  <p>The Harris-Benedict equation has repeatedly been found to run high, but the size of the gap depends on the group studied. In the 1990 study of 498 healthy adults, the original 1919 formula overestimated measured resting energy expenditure by 5% on average. That figure belongs to that sample and to the 1919 version; it is not a fixed offset that applies to every person today. The 1984 revision changed the coefficients, yet in Frankenfield's 2013 validation study of 337 adults the Harris-Benedict equation still tended to overestimate.</p>
 
   <p>We include the Harris-Benedict equation because many users encounter it in other contexts (fitness apps, older clinical literature) and want to compare results. We clearly label it as a secondary option and explain its tendency to overestimate.</p>
 
   <h3>Katch-McArdle Equation (1996)</h3>
 
-  <p>The Katch-McArdle equation takes a fundamentally different approach: rather than using total body weight, it uses lean body mass (LBM) to estimate BMR. This makes it the most accurate formula for individuals who know their body fat percentage with reasonable precision, particularly athletes and muscular individuals whose higher muscle mass elevates BMR beyond what weight-based equations predict.</p>
+  <p>The Katch-McArdle equation takes a fundamentally different approach: rather than using total body weight, it uses lean body mass (LBM) to estimate BMR. This can matter for athletes and muscular people, whose higher muscle mass raises resting energy expenditure above what weight-based equations assume. The estimate is only as good as the body fat figure you enter.</p>
 
   <p>The formula is:</p>
 
@@ -149,13 +149,13 @@
     Where lean body mass = total body weight &times; (1 &minus; body fat percentage / 100)</p>
   </div>
 
-  <p>Published in William D. McArdle, Frank I. Katch, and Victor L. Katch's textbook <em>Essentials of Exercise Physiology</em> (1996), this equation is based on the well-established principle that metabolically active tissue (primarily muscle) is the main driver of resting energy expenditure. When body fat percentage is accurately measured (via DEXA scan, hydrostatic weighing, or quality skinfold calipers), the Katch-McArdle equation can achieve accuracy rates of approximately 90% within &plusmn;10% of measured BMR.</p>
+  <p>Published in William D. McArdle, Frank I. Katch, and Victor L. Katch's textbook <em>Essentials of Exercise Physiology</em> (1996), this equation is based on the well-established principle that metabolically active tissue (primarily muscle) is the main driver of resting energy expenditure. We have not found a validation study that supports a specific accuracy rate for this equation in the general population, so we do not publish one. The direct comparisons we located are small, cover specific groups, and point in different directions: it overestimated measured resting metabolic rate by about 6% in 71 stroke survivors (the closest of nine equations tested), all seven equations tested overestimated by 4.3% to 14.9% in 56 overweight former athletes, and all eight equations tested underestimated in 30 male weightlifters. An accurate body fat measurement (DEXA, hydrostatic weighing, or skilled skinfold calipers) reduces one source of error, but the result is still an estimate to check against your own weight trend.</p>
 
-  <p>The trade-off is that it requires an additional input (body fat percentage) that most users do not know precisely. For this reason, we offer it as an option on our BMR calculator and link to our Body Fat Calculator to help users estimate their body fat percentage first.</p>
+  <p>The trade-off is that it requires an additional input (body fat percentage) that most users do not know precisely. For this reason, we offer it as an option on our BMR calculator and on the TDEE calculator on our homepage, and link to our Body Fat Calculator to help users estimate their body fat percentage first.</p>
 
   <h2>Activity Level Multipliers (PAL Values)</h2>
 
-  <p>To convert BMR into Total Daily Energy Expenditure, we multiply by a Physical Activity Level (PAL) factor. Our multipliers are derived from the FAO/WHO/UNU expert consultation on energy requirements, published in 2001 as part of the report "Human Energy Requirements."</p>
+  <p>To convert BMR into Total Daily Energy Expenditure, we multiply by a physical activity level (PAL) factor. Our five multipliers (1.2 to 1.9) are the activity factors that most calorie calculators and nutrition textbooks pair with BMR equations. They are not the values in the 2001 FAO/WHO/UNU report <em>Human Energy Requirements</em>, which uses a higher set: a PAL of 1.40 to 1.69 for a sedentary or light lifestyle, 1.70 to 1.99 for an active or moderately active one, and 2.00 to 2.40 for a vigorous one.</p>
 
   <div class="table-wrapper">
     <table>
@@ -172,9 +172,9 @@
     </table>
   </div>
 
-  <p>The PAL system is the internationally accepted standard for expressing habitual physical activity levels. A PAL of 1.2 represents the minimum energy expenditure needed to sustain a sedentary lifestyle, while a PAL of 1.9 represents the upper range of sustainable physical activity for most individuals. The FAO/WHO/UNU consultation specifically recommended these values for use in estimating total energy requirements in population groups and individuals.</p>
+  <p>Expressing daily activity as a multiple of resting metabolism is standard practice in energy research, but the two sets of numbers do not match. Our lowest multiplier (1.2) sits below the FAO/WHO/UNU range, and our highest (1.9) falls in the middle of it.</p>
 
-  <p>We use these standardized values rather than proprietary multipliers because they are transparent, reproducible, and grounded in metabolic research. When in doubt, we recommend users select the lower activity level, as research consistently shows that most people overestimate their physical activity.</p>
+  <p>We keep the lower set so our results line up with the calculators most people already use. The gap between the two systems is a reminder that the activity factor is the least precise part of any TDEE estimate. When in doubt, choose the lower level and check the result against two to three weeks of weigh-ins. Our <a href="/learn/activity-level-guidelines/">activity level guide</a> explains how to choose.</p>
 
   <h2>Body Fat Estimation: U.S. Navy Method</h2>
 
@@ -270,7 +270,8 @@
 
   <h2>Limitations and Why These Are Estimates</h2>
 
-  <div class="disclaimer">
+  <div class="disclaimer"><p class="review-line">Reviewed by the TDEEBMR editorial team &middot; Last checked December 7, 2026 &middot; Not medically reviewed &middot; <a href="/editorial-policy/#corrections">Report an error</a></p>
+
     <strong>Important: Understanding the Limitations</strong>
     All formulas used by TDEEBMR provide <em>estimates</em>, not exact measurements. Individual metabolic rates can vary by 10-15% or more from predicted values due to genetic factors, hormonal status, organ mass variation, gut microbiome composition, and other biological variables not captured by population-based equations.
   </div>
@@ -290,10 +291,14 @@
   <h2>References</h2>
 
   <ol>
-    <li>Mifflin MD, St Jeor ST, Hill LA, Scott BJ, Daugherty SA, Koh YO. A new predictive equation for resting energy expenditure in healthy individuals. <em>Am J Clin Nutr.</em> 1990;51(2):241-247. doi:10.1093/ajcn/51.2.241</li>
-    <li>Frankenfield D, Roth-Yousey L, Compher C. Comparison of predictive equations for resting metabolic rate in healthy subjects. <em>J Am Diet Assoc.</em> 2005;105(5):775-789. doi:10.1016/j.jada.2005.02.005</li>
+    <li>Mifflin MD, St Jeor ST, Hill LA, Scott BJ, Daugherty SA, Koh YO. A new predictive equation for resting energy expenditure in healthy individuals. <em>Am J Clin Nutr.</em> 1990;51(2):241-247. doi:10.1093/ajcn/51.2.241. <a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+    <li>Frankenfield D, Roth-Yousey L, Compher C. Comparison of predictive equations for resting metabolic rate in healthy nonobese and obese adults: a systematic review. <em>J Am Diet Assoc.</em> 2005;105(5):775-789. doi:10.1016/j.jada.2005.02.005. <a href="https://pubmed.ncbi.nlm.nih.gov/15883556/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+<li>Frankenfield D. Bias and accuracy of resting metabolic rate equations in non-obese and obese adults. <em>Clin Nutr.</em> 2013;32(6):976-982. doi:10.1016/j.clnu.2013.03.022. <a href="https://pubmed.ncbi.nlm.nih.gov/23631843/" rel="nofollow noopener" target="_blank">PubMed</a></li>
     <li>Harris JA, Benedict FG. A biometric study of human basal metabolism. <em>Proc Natl Acad Sci U S A.</em> 1918;4(12):370-389.</li>
     <li>Roza AM, Shizgal HM. The Harris Benedict equation reevaluated: resting energy requirements and the body cell mass. <em>Am J Clin Nutr.</em> 1984;40(1):168-182. doi:10.1093/ajcn/40.1.168</li>
+<li>Ryan, A. S., Novitskaya, M., &amp; Treuth, A. L. (2022). Predictive equations overestimate resting metabolic rate in survivors of chronic stroke. <em>Archives of Physical Medicine and Rehabilitation</em>, 103(7), 1352-1359. <a href="https://pubmed.ncbi.nlm.nih.gov/35192798/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+<li>Jesus, F., et al. (2020). Are predictive equations a valid method of assessing the resting metabolic rate of overweight or obese former athletes? <em>European Journal of Sport Science</em>, 20(9), 1225-1234. <a href="https://pubmed.ncbi.nlm.nih.gov/31868121/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+<li>Joseph, M., et al. (2017). Are predictive equations for estimating resting energy expenditure accurate in Asian Indian male weightlifters? <em>Indian Journal of Endocrinology and Metabolism</em>, 21(4), 515-519. <a href="https://pubmed.ncbi.nlm.nih.gov/28670532/" rel="nofollow noopener" target="_blank">PubMed</a></li>
     <li>McArdle WD, Katch FI, Katch VL. <em>Essentials of Exercise Physiology.</em> 5th ed. Wolters Kluwer; 2015.</li>
     <li>Hodgdon JA, Beckett MB. Prediction of percent body fat for U.S. Navy men and women from neck and hip circumference. <em>Naval Health Research Center Report No. NHRC-TR-84-011.</em> 1984.</li>
     <li>FAO/WHO/UNU. Human energy requirements: report of a joint FAO/WHO/UNU expert consultation. <em>FAO Food Nutr Pap.</em> 2001;(74):1-146.</li>
@@ -351,6 +356,7 @@
         <h4>Company</h4>
         <ul>
           <li><a href="/about/">About Us</a></li>
+          <li><a href="/editorial-policy/">Editorial Policy</a></li>
           <li><a href="/methodology/">Methodology</a></li>
           <li><a href="/disclaimer/">Medical Disclaimer</a></li>
           <li><a href="/privacy/">Privacy Policy</a></li>
