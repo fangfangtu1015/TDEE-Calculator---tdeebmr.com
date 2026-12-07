@@ -71,7 +71,7 @@
       "name": "Which BMR formula is most accurate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Mifflin-St Jeor equation (1990) is considered the most accurate for the general population, with approximately 82% of predictions falling within 10% of measured values. The Katch-McArdle formula is more precise when you know your body fat percentage, especially for muscular individuals. The Harris-Benedict equation, while historically important, tends to overestimate BMR by about 5% for modern populations."
+        "text": "No formula is the most accurate for everyone. In a 2013 validation study of 337 community-living adults, the Mifflin-St Jeor equation (1990) came within 10% of the measured value for 82% of participants and was the only equation with no systematic bias. The Katch-McArdle formula uses lean body mass, so its result depends on how accurate your body fat percentage is, and we found no validation study giving it a general accuracy rate. The original 1919 Harris-Benedict equation overestimated measured values by 5% on average in a 1990 study of 498 adults, which is why we do not use it as the default."
       }
     },
     {
@@ -108,7 +108,7 @@
   "@type": "MedicalWebPage",
   "name": "BMR Calculator - Basal Metabolic Rate (Mifflin, Harris-Benedict, Katch-McArdle)",
   "datePublished": "2026-11-03",
-  "dateModified": "2026-11-07",
+  "dateModified": "2026-12-07",
   "specialty": "Nutrition",
   "audience": {
     "@type": "MedicalAudience",
@@ -241,16 +241,16 @@
 
           <h2 id="formulas">The Three BMR Formulas</h2>
           <h3>Mifflin-St Jeor Equation (1990)</h3>
-          <p>Developed by Mifflin, St Jeor, and colleagues and published in the <em>American Journal of Clinical Nutrition</em>, this equation is considered the most accurate predictive formula for resting energy expenditure in the general population. It was derived from a study of 498 subjects and has been validated in numerous subsequent studies.</p>
+          <p>Developed by Mifflin, St Jeor, and colleagues and published in the <em>American Journal of Clinical Nutrition</em>, this equation is the weight-based formula that validation reviews rate as most reliable for the general population. It was derived from a study of 498 subjects and has been validated in numerous subsequent studies.</p>
           <div class="info-box">
             <h4>Formula</h4>
             <p><strong>Male:</strong> BMR = 10 x weight(kg) + 6.25 x height(cm) - 5 x age + 5<br>
             <strong>Female:</strong> BMR = 10 x weight(kg) + 6.25 x height(cm) - 5 x age - 161</p>
           </div>
-          <p>The Academy of Nutrition and Dietetics recommends the Mifflin-St Jeor equation as the most reliable for estimating BMR in healthy individuals, with approximately 82% of predictions falling within 10% of measured values via indirect calorimetry.</p>
+          <p>An evidence analysis for the American Dietetic Association (Frankenfield et al., 2005) concluded that the Mifflin-St Jeor equation was the most reliable of the four commonly used equations, while noting that older adults and ethnic minorities were underrepresented in the validation studies. In a later validation study of 337 adults, 82% of its predictions fell within 10% of values measured by indirect calorimetry (Frankenfield, 2013).</p>
 
           <h3>Harris-Benedict Equation (1919, Revised 1984)</h3>
-          <p>Originally published by James Harris and G Benedict in 1919 and revised by Roza and Shizgal in 1984, this was the gold standard for decades. The revised equation improved accuracy for contemporary populations but still tends to overestimate BMR by approximately 5% compared to modern measurements.</p>
+          <p>Originally published by James Harris and G Benedict in 1919 and revised by Roza and Shizgal in 1984, this was the gold standard for decades. In the 1990 study that introduced Mifflin-St Jeor, the original 1919 version overestimated measured resting energy expenditure by about 5% on average across 498 healthy adults. In a 2013 study of 337 community-living adults, the revised version tended to overestimate as well. Both are averages for the groups studied, not a result for every person.</p>
           <div class="info-box">
             <h4>Revised Formula (Roza &amp; Shizgal, 1984)</h4>
             <p><strong>Male:</strong> BMR = 88.362 + 13.397 x weight(kg) + 4.799 x height(cm) - 5.677 x age<br>
@@ -263,7 +263,7 @@
             <h4>Formula</h4>
             <p>BMR = 370 + 21.6 x LBM(kg), where LBM = weight x (1 - body fat % / 100)</p>
           </div>
-          <p>When accurate body fat data is available (from DEXA scan, hydrostatic weighing, or quality skinfold calipers), the Katch-McArdle formula achieves approximately 90% accuracy within 10% of measured values, outperforming both Mifflin-St Jeor and Harris-Benedict for this population.</p>
+          <p>We have not found a validation study that supports a specific accuracy rate for this formula in the general population. The direct comparisons we located are small and give mixed results: it overestimated measured resting metabolic rate by about 6% in 71 stroke survivors (the closest of nine equations tested), all seven equations tested overestimated by 4.3% to 14.9% in 56 overweight former athletes, and all eight equations tested underestimated in 30 male weightlifters. An accurate body fat measurement (DEXA scan, hydrostatic weighing, or quality skinfold calipers) removes one source of error, but the result is still an estimate.</p>
 
           <h2 id="changes">How BMR Changes Over Time</h2>
           <p>Your BMR is not a fixed number. It changes in response to several factors:</p>
@@ -286,7 +286,7 @@
           </div>
           <div class="faq-item">
             <button class="faq-question">Which BMR formula is most accurate?</button>
-            <div class="faq-answer"><p>The Mifflin-St Jeor equation (1990) is considered the most accurate for the general population, with approximately 82% of predictions falling within 10% of measured values. The Katch-McArdle formula is more precise when you know your body fat percentage, especially for muscular individuals. The Harris-Benedict equation, while historically important, tends to overestimate BMR by about 5% for modern populations.</p></div>
+            <div class="faq-answer"><p>No formula is the most accurate for everyone. In a 2013 validation study of 337 community-living adults, the Mifflin-St Jeor equation (1990) came within 10% of the measured value for 82% of participants and was the only equation with no systematic bias. The Katch-McArdle formula uses lean body mass, so its result depends on how accurate your body fat percentage is, and we found no validation study giving it a general accuracy rate. The original 1919 Harris-Benedict equation overestimated measured values by 5% on average in a 1990 study of 498 adults, which is why we do not use it as the default.</p></div>
           </div>
           <div class="faq-item">
             <button class="faq-question">Does BMR decrease with age?</button>
@@ -308,8 +308,12 @@
             <li>Mifflin, M. D., St Jeor, S. T., Hill, L. A., Scott, B. J., Daugherty, S. A., &amp; Koh, Y. O. (1990). A new predictive equation for resting energy expenditure in healthy individuals. <em>American Journal of Clinical Nutrition</em>, 51(2), 241-247. <a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" rel="nofollow noopener" target="_blank">PubMed</a></li>
             <li>Roza, A. M., &amp; Shizgal, H. M. (1984). The Harris Benedict equation reevaluated: resting metabolic requirements and the stress factor. <em>American Journal of Clinical Nutrition</em>, 40(1), 168-182. <a href="https://pubmed.ncbi.nlm.nih.gov/6741842/" rel="nofollow noopener" target="_blank">PubMed</a></li>
             <li>Katch, V. L., &amp; McArdle, W. D. (1996). <em>Essentials of Exercise Physiology</em> (2nd ed.). Lea &amp; Febiger.</li>
-            <li>Frankenfield, D., Roth-Yousey, L., &amp; Compher, C. (2005). Comparison of predictive equations for resting metabolic rate in healthy subjects. <em>Journal of the American Dietetic Association</em>, 105(5), 775-789. <a href="https://pubmed.ncbi.nlm.nih.gov/15883560/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+            <li>Frankenfield, D., Roth-Yousey, L., &amp; Compher, C. (2005). Comparison of predictive equations for resting metabolic rate in healthy nonobese and obese adults: a systematic review. <em>Journal of the American Dietetic Association</em>, 105(5), 775-789. <a href="https://pubmed.ncbi.nlm.nih.gov/15883556/" rel="nofollow noopener" target="_blank">PubMed</a></li>
             <li>Leibel, R. L., Rosenbaum, M., &amp; Hirsch, J. (1995). Changes in energy expenditure resulting from altered body weight. <em>New England Journal of Medicine</em>, 332(10), 621-628. <a href="https://pubmed.ncbi.nlm.nih.gov/7845406/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+<li>Frankenfield, D. (2013). Bias and accuracy of resting metabolic rate equations in non-obese and obese adults. <em>Clinical Nutrition</em>, 32(6), 976-982. <a href="https://pubmed.ncbi.nlm.nih.gov/23631843/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+<li>Ryan, A. S., Novitskaya, M., &amp; Treuth, A. L. (2022). Predictive equations overestimate resting metabolic rate in survivors of chronic stroke. <em>Archives of Physical Medicine and Rehabilitation</em>, 103(7), 1352-1359. <a href="https://pubmed.ncbi.nlm.nih.gov/35192798/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+<li>Jesus, F., et al. (2020). Are predictive equations a valid method of assessing the resting metabolic rate of overweight or obese former athletes? <em>European Journal of Sport Science</em>, 20(9), 1225-1234. <a href="https://pubmed.ncbi.nlm.nih.gov/31868121/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+<li>Joseph, M., et al. (2017). Are predictive equations for estimating resting energy expenditure accurate in Asian Indian male weightlifters? <em>Indian Journal of Endocrinology and Metabolism</em>, 21(4), 515-519. <a href="https://pubmed.ncbi.nlm.nih.gov/28670532/" rel="nofollow noopener" target="_blank">PubMed</a></li>
           </ol>
         </div>
 
@@ -374,6 +378,7 @@
 
 <div class="site-disclaimer">
   <div class="container">
+<p class="review-line">Reviewed by the TDEEBMR editorial team &middot; Last checked December 7, 2026 &middot; Not medically reviewed &middot; <a href="/editorial-policy/#corrections">Report an error</a></p>
     This tool provides estimates for educational purposes only. Consult a healthcare professional before making dietary changes.
   </div>
 </div>
@@ -410,6 +415,7 @@
         <h4>Company</h4>
         <ul>
           <li><a href="/about/">About Us</a></li>
+          <li><a href="/editorial-policy/">Editorial Policy</a></li>
           <li><a href="/methodology/">Methodology</a></li>
           <li><a href="/disclaimer/">Medical Disclaimer</a></li>
           <li><a href="/privacy/">Privacy Policy</a></li>

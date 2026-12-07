@@ -1141,3 +1141,47 @@ footer ul a:hover { color: white; }
 .references ol li a:hover {
   color: var(--primary-dark);
 }
+
+.review-line {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+  margin: 28px 0 10px;
+  line-height: 1.6;
+}
+
+.site-disclaimer .review-line {
+  border-top: none;
+  padding-top: 0;
+  margin: 0 0 8px;
+}
+
+.review-line a {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+/* Activity level calculator */
+.pal-scale { margin-top: 20px; padding: 16px; background: var(--bg); border-radius: var(--radius-sm); border: 1px solid var(--border); }
+.pal-scale-bar { position: relative; display: flex; height: 12px; border-radius: 6px; overflow: hidden; }
+.pal-seg { display: block; height: 100%; }
+.pal-seg-1, .pal-seg-5 { flex: 0 0 17.2%; }
+.pal-seg-2, .pal-seg-3, .pal-seg-4 { flex: 0 0 21.9%; }
+.pal-seg-1 { background: #94a3b8; }
+.pal-seg-2 { background: #22c55e; }
+.pal-seg-3 { background: #84cc16; }
+.pal-seg-4 { background: #f59e0b; }
+.pal-seg-5 { background: #ef4444; }
+.pal-marker { position: absolute; top: -4px; left: 0; width: 4px; height: 20px; background: var(--text); border-radius: 2px; transition: left 0.3s; }
+.pal-scale-labels { display: flex; margin-top: 6px; font-size: 0.72rem; line-height: 1.3; color: var(--text-light); text-align: center; }
+.pal-scale-labels span { display: block; }
+.pal-scale-labels span:nth-child(1), .pal-scale-labels span:nth-child(5) { flex: 0 0 17.2%; }
+.pal-scale-labels span:nth-child(2), .pal-scale-labels span:nth-child(3), .pal-scale-labels span:nth-child(4) { flex: 0 0 21.9%; }
+.pal-breakdown { list-style: none; margin: 16px 0 0; padding: 0; font-size: 0.9rem; }
+.pal-breakdown li { display: flex; justify-content: space-between; gap: 16px; padding: 6px 0; border-bottom: 1px dashed var(--border); }
+.pal-breakdown li.total { border-bottom: none; border-top: 1px solid var(--border); font-weight: 600; }
+.pal-note { margin: 12px 0 0; font-size: 0.9rem; color: var(--text-light); }
+@media (max-width: 480px) { .pal-scale-labels { font-size: 0.6rem; } }
+.calc-card .form-group { min-width: 0; }
+.calc-card .form-group select { width: 100%; max-width: 100%; }

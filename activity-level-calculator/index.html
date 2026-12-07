@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WMQC6WRK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<title>TDEE Activity Level Calculator: Which Level Are You? | TDEEBMR</title>
+<meta name="description" content="Work out your TDEE activity level from your job, daily steps and training. See which multiplier to choose, how the estimate was built, and how to check it against your weight.">
+  <meta property="og:title" content="TDEE Activity Level Calculator: Which Level Are You?">
+  <meta property="og:description" content="Work out your TDEE activity level from your job, daily steps and training. See which multiplier to choose, how the estimate was built, and how to check it against your weight.">
+  <meta property="og:image" content="https://tdeebmr.com/images/og-default.png">
+  <meta property="og:url" content="https://tdeebmr.com/activity-level-calculator/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TDEE Activity Level Calculator: Which Level Are You?">
+  <meta name="twitter:description" content="Work out your TDEE activity level from your job, daily steps and training. See which multiplier to choose, how the estimate was built, and how to check it against your weight.">
+  <meta name="twitter:image" content="https://tdeebmr.com/images/og-default.png">
+<link rel="canonical" href="https://tdeebmr.com/activity-level-calculator/">
+<link rel="stylesheet" href="/css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://tdeebmr.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://tdeebmr.com/calculators/" },
+    { "@type": "ListItem", "position": 3, "name": "Activity Level Calculator", "item": "https://tdeebmr.com/activity-level-calculator/" }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "TDEE Activity Level Calculator",
+  "url": "https://tdeebmr.com/activity-level-calculator/",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Web",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Free activity level check for TDEE calculations. Enter your job type, daily steps and training to get your estimated physical activity level and the closest of the five multipliers used by the TDEE calculator."
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is the activity multiplier the same as PAL?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They are related but not identical. Physical activity level is total energy expenditure divided by basal metabolic rate, measured in a study. The multipliers 1.2 to 1.9 used by our calculator and most online TDEE calculators are conventional estimates of that ratio. The difference shows in the ranges: a 2001 FAO/WHO/UNU expert report puts sedentary and light lifestyles at a PAL of 1.40 to 1.69 and active ones at 1.70 to 1.99, so a measured PAL of 1.6 counts as light activity there and as Moderately Active here. For choosing a setting on this site, use the five multipliers. For comparing yourself with research papers, remember the labels differ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my week changes with shifts or seasons?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use a typical week from the last month, not your best week. If you rotate between day and night shifts or between busy and quiet seasons, run the estimate twice, once for each kind of week, and start with the lower of the two results. Then let your weight trend over two to three weeks tell you whether to move up a level."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the level change if I use the Katch-McArdle formula?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The multiplier describes how active you are and is applied the same way to either formula. Our TDEE calculator uses Mifflin-St Jeor by default and switches to Katch-McArdle when you enter a body fat percentage, and the activity setting you pick stays the same. Only the base number it multiplies changes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I pick a lower level to lose weight faster?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Pick the level that matches your activity, then set your deficit from that maintenance figure. Choosing a level that is too low makes the calculated maintenance too low, so the deficit you add on top is larger than you intended and you will lose weight faster than planned. If you are unsure between two levels, take the lower one, but check it against two to three weeks of weigh-ins and adjust by 100 to 200 calories rather than guessing again."
+      }
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "TDEE Activity Level Calculator: Which Level Are You?",
+  "datePublished": "2026-12-07",
+  "dateModified": "2026-12-07",
+  "specialty": "Nutrition",
+  "audience": {
+    "@type": "MedicalAudience",
+    "audienceType": "Patients"
+  },
+  "url": "https://tdeebmr.com/activity-level-calculator/",
+  "description": "Work out your TDEE activity level from your job, daily steps and training. See which multiplier to choose, how the estimate was built, and how to check it against your weight."
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a href="/" class="logo">TDEE<span>BMR</span></a>
+    <button class="mobile-menu-btn" aria-label="Toggle menu">&#9776;</button>
+    <nav>
+      <a href="/calculators/">Calculators</a>
+      <a href="/learn/">Learn</a>
+      <a href="/methodology/">Methodology</a>
+      <a href="/about/">About</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="/">Home</a> <span>/</span> <a href="/calculators/">Calculators</a> <span>/</span> Activity Level Calculator
+    </div>
+    <h1>TDEE Activity Level Calculator</h1>
+    <p>Not sure whether to pick Sedentary, Lightly Active or Moderately Active? Answer a few questions about a normal week and see which multiplier fits, how the estimate was built, and how to check it against your own weight.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="page-layout">
+      <div>
+        <div class="calc-card">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="al-work">What is your job like on a normal day?</label>
+              <select id="al-work">
+                <option value="0">Mostly seated (desk work, driving, working from home)</option>
+                <option value="0.06">On my feet much of the day with light tasks (teaching, retail, kitchen work, nursing)</option>
+                <option value="0.45">Heavy manual work most of the day (lifting, carrying, digging, loading)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="al-steps">Average daily steps</label>
+              <input type="number" id="al-steps" placeholder="e.g. 7000" min="0" max="60000" step="1">
+            </div>
+            <div class="form-group">
+              <label for="al-sessions">Training sessions per week</label>
+              <input type="number" id="al-sessions" placeholder="0 to 14" min="0" max="14" step="1" value="0">
+            </div>
+            <div class="form-group">
+              <label for="al-mins">Typical session length</label>
+              <select id="al-mins">
+                <option value="30">30 minutes</option>
+                <option value="45">45 minutes</option>
+                <option value="60" selected>60 minutes</option>
+                <option value="90">90 minutes</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="al-int">How hard is a typical session?</label>
+              <select id="al-int">
+                <option value="4">Easy: you could sing (brisk walking, easy cycling, light weights)</option>
+                <option value="6" selected>Moderate: you can talk in short sentences (fitness classes, lap swimming, steady cycling)</option>
+                <option value="9">Hard: you can get out a few words (running, hard intervals, heavy circuits)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="al-captured">Does your step count already include this training?</label>
+              <select id="al-captured">
+                <option value="walk" selected>Mostly walking or easy jogging, so yes</option>
+                <option value="run">Mostly running, so the steps count but each minute burns more than walking</option>
+                <option value="other">No, mostly cycling, swimming, rowing, weights or a sport</option>
+              </select>
+            </div>
+          </div>
+
+          <button class="btn" id="al-btn">Estimate my activity level</button>
+
+          <div class="results" id="al-results">
+            <div class="result-main">
+              <div class="value" id="al-pal">--</div>
+              <div class="label" id="al-level">Estimated physical activity level</div>
+            </div>
+
+            <div class="pal-scale">
+              <div class="pal-scale-bar">
+                <span class="pal-seg pal-seg-1"></span>
+                <span class="pal-seg pal-seg-2"></span>
+                <span class="pal-seg pal-seg-3"></span>
+                <span class="pal-seg pal-seg-4"></span>
+                <span class="pal-seg pal-seg-5"></span>
+                <div class="pal-marker" id="al-marker"></div>
+              </div>
+              <div class="pal-scale-labels">
+                <span>Sedentary<br>1.2</span>
+                <span>Lightly Active<br>1.375</span>
+                <span>Moderately Active<br>1.55</span>
+                <span>Very Active<br>1.725</span>
+                <span>Extra Active<br>1.9</span>
+              </div>
+            </div>
+
+            <ul class="pal-breakdown" id="al-breakdown"></ul>
+            <p id="al-echo"></p>
+            <p id="al-note" class="pal-note"></p>
+          </div>
+        </div>
+
+        <div style="margin-top:48px;max-width:800px">
+          <h2 id="why-it-matters">Why the Activity Level Decides Most of the Result</h2>
+          <p>A TDEE calculator multiplies your resting metabolic rate by a number that stands for how much you move. The resting rate comes from an equation with a known error range. The activity number comes from you, and it is the step where people most often go wrong, because the labels are written in terms of gym sessions while your daily total depends on the whole day.</p>
+          <p>The size of the error is easy to show. At a resting metabolic rate of 1,500 kcal a day, the multiplier 1.375 gives 2,063 kcal for maintenance and 1.55 gives 2,325 kcal. One level is 263 kcal a day at that size, or 1,840 kcal over a week, and the gap between the lowest and highest level is about 1,050 kcal a day.</p>
+
+          <h2 id="how-it-works">How This Estimate Is Built</h2>
+          <p>The estimate starts with your step count. A team at the Chinese Center for Disease Control and Prevention fitted an equation to accelerometer data from 743 adults (mean age 31) and checked it against physical activity level measured with doubly labelled water: <strong>PAL = 1.17 + 0.000028 &times; daily steps</strong>. On its own that gives 1.31 for 5,000 steps a day and 1.45 for 10,000.</p>
+          <p>Steps miss two things: time spent on your feet without walking, and training that a step counter does not record. The tool adds a small allowance for each. It then matches the total to the closest of the five multipliers our <a href="/">TDEE calculator</a> offers. The dividing lines fall at 1.29, 1.46, 1.64 and 1.81.</p>
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr><th>Input</th><th>What it adds</th><th>Where the figure comes from</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Steps</td><td>0.028 per 1,000 steps, on top of 1.17</td><td>The equation fitted to 743 adults (Wang et al., 2023)</td></tr>
+                <tr><td>On your feet with light tasks</td><td>+0.06</td><td>Standing burns about 0.15 kcal a minute more than sitting across 46 studies (Saeidifard et al., 2018). About six hours on your feet is roughly 55 kcal a day for a 65 kg adult, plus a small amount for handling goods or equipment</td></tr>
+                <tr><td>Heavy manual work</td><td>+0.45</td><td>Construction tasks averaged 4.9 kcal a minute and farm work 6.0 in men, in a review of 61 studies (Poulianiti et al., 2019). About four hours of that in place of seated work is roughly 800 kcal a day, part of which your walking steps already cover</td></tr>
+                <tr><td>Training a step counter misses</td><td>(intensity in METs &minus; 1.3) &times; hours per week &divide; 168</td><td>Easy, moderate and hard sessions are counted as 4, 6 and 9 METs. The 1.3 is the seated time the session replaces</td></tr>
+                <tr><td>Running</td><td>(intensity in METs &minus; 3) &times; hours per week &divide; 168</td><td>Your running steps are already in the step count at walking value, so only the extra cost per minute is added</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>The step equation is the best-supported part of this method. The two job allowances and the training term are our own rough adjustments, built from the studies listed above, and they are the least certain part of the result. The <a href="/methodology/">methodology page</a> lists every formula the site uses.</p>
+
+          <h2 id="steps-table">What Steps Alone Would Tell You</h2>
+          <p>If you entered nothing but a step count and a seated job, the estimate would fall as follows.</p>
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr><th>Average daily steps</th><th>Estimated PAL</th><th>Closest setting</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>2,500</td><td>1.24</td><td>Sedentary (1.2)</td></tr>
+                <tr><td>5,000</td><td>1.31</td><td>Lightly Active (1.375)</td></tr>
+                <tr><td>7,500</td><td>1.38</td><td>Lightly Active (1.375)</td></tr>
+                <tr><td>10,000</td><td>1.45</td><td>Lightly Active (1.375)</td></tr>
+                <tr><td>12,500</td><td>1.52</td><td>Moderately Active (1.55)</td></tr>
+                <tr><td>15,000</td><td>1.59</td><td>Moderately Active (1.55)</td></tr>
+                <tr><td>20,000</td><td>1.73</td><td>Very Active (1.725)</td></tr>
+                <tr><td>25,000</td><td>1.87</td><td>Extra Active (1.9)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>On this equation the step bands are wider than many online tables suggest. Anywhere from about 4,200 to 10,400 steps a day lands on Lightly Active, and it takes about 16,700 a day to reach the range of Very Active. Walking is a moderate-intensity activity and an hour of it a day is a real addition to a desk routine, but it is not the same as a physically demanding job or daily hard training.</p>
+
+          <h2 id="common-cases">Five Situations People Ask About</h2>
+          <p>The numbers below are this tool's output for each set of inputs.</p>
+
+          <h3>Desk job plus three gym sessions a week</h3>
+          <p>Take 5,000 steps a day, a seated job, and three 45-minute moderate sessions that a step counter does not record. Steps add 0.14 and training adds 0.06, for an estimate of 1.37. The closest setting is <strong>Lightly Active (1.375)</strong>. It reaches Moderately Active only at about 8,200 steps a day on top of the same training.</p>
+
+          <h3>10,000 steps a day and no exercise</h3>
+          <p>The equation gives 1.45, which is <strong>Lightly Active (1.375)</strong>, a short way below the line for Moderately Active at 1.46. Cross about 10,400 steps a day and the result moves up one level.</p>
+
+          <h3>Five sessions a week, seated the rest of the time</h3>
+          <p>Five 60-minute moderate sessions at 5,000 daily steps give 1.45, on the line between <strong>Lightly Active and Moderately Active</strong>. The "3 to 5 days a week" wording on the Moderately Active label suggests a higher level than the arithmetic supports here. The rest of the day decides it: at 5,500 steps or more the estimate becomes Moderately Active, and so do 90-minute sessions (1.52) or hard sessions (1.54).</p>
+
+          <h3>A job that keeps you moving</h3>
+          <p>Being on your feet with light tasks at 10,000 steps gives 1.51, which is <strong>Moderately Active (1.55)</strong>. At 6,000 steps the same job gives 1.40 and lands on Lightly Active, so an on-your-feet job alone does not justify Very Active. Heavy manual work is different: at 15,000 steps the estimate is 2.04, above the highest multiplier on this site. <strong>Choose Extra Active (1.9)</strong> in that case and expect the calculator's result to be a little below what you burn.</p>
+
+          <h3>Why the number of sessions is not the activity level</h3>
+          <p>Five one-hour sessions are five hours out of the 168 in a week, about 3% of it. The activity level describes the average day, so what happens in the other 163 hours carries most of the weight. Two people who train identically can sit a full level apart if one walks 12,000 steps at work and the other drives to a desk. That is also why the training term in this tool is smaller than many people expect.</p>
+
+          <h2 id="check-it">Check the Estimate Against Your Own Weight</h2>
+          <p>Enter the level the tool suggests in the <a href="/">TDEE calculator</a> and eat close to the maintenance figure it returns for two to three weeks. Weigh yourself several times a week and compare the averages of the first and last week. If your weight is drifting down on what should be maintenance, your true level is higher. If it is drifting up, it is lower. Move your calorie target by 100 to 200 kcal a day and watch another two weeks before changing it again.</p>
+
+          <div class="key-takeaway">
+            <h4>Key Takeaway</h4>
+            <p>Your activity level is an average over the whole week, not a count of gym sessions. Estimate it from your steps, your job and your training together, pick the closest multiplier, and let two to three weeks of weigh-ins have the final word.</p>
+          </div>
+
+          <h2 id="limits">Where This Estimate Is Weak</h2>
+          <p><strong>Individual results scatter widely.</strong> When the step equation was checked against doubly labelled water, the differences between predicted and measured PAL averaged 0.05, with 95% limits of agreement from &minus;0.26 to 0.36. A difference of 0.3 is more than one level on this site's scale. The sample was Chinese adults with a mean age of 31, so the fit for other groups is not known.</p>
+          <p><strong>Step counts are not measured the same way twice.</strong> A phone left on a desk misses every step you take without it, and wrist devices add steps of their own. Use a full-week average from whichever device you carry most often, and treat the number as approximate.</p>
+          <p><strong>The five labels are conventions, not measurements.</strong> A 2001 FAO/WHO/UNU expert report grouped lifestyles by measured PAL: 1.40 to 1.69 for sedentary and light activity, 1.70 to 1.99 for active or moderately active lifestyles, and 2.00 to 2.40 for vigorous ones. By that scale most adults sit higher than the multiplier labels suggest. In a doubly labelled water study of 73 adults aged 35 to 49 in Beijing, PAL averaged 1.77 in men and 1.66 in women, the kind of job a person held predicted total energy expenditure, and time spent on leisure activity did not. If your weight holds steady on more calories than your result, believe the scale.</p>
+          <p style="font-size:0.85rem;color:var(--text-light)">Sources: Wang et al. (2023), <em>Wei Sheng Yan Jiu</em> 52(2), 213-218 (<a href="https://pubmed.ncbi.nlm.nih.gov/37062682/" rel="nofollow noopener" target="_blank">PubMed</a>); Saeidifard et al. (2018), <em>European Journal of Preventive Cardiology</em> 25(5), 522-538 (<a href="https://pubmed.ncbi.nlm.nih.gov/29385357/" rel="nofollow noopener" target="_blank">PubMed</a>); Poulianiti, Havenith &amp; Flouris (2019), <em>Industrial Health</em> 57(3), 283-305 (<a href="https://pubmed.ncbi.nlm.nih.gov/30058597/" rel="nofollow noopener" target="_blank">PubMed</a>); Yao et al. (2002), <em>European Journal of Clinical Nutrition</em> 56(7), 575-584 (<a href="https://pubmed.ncbi.nlm.nih.gov/12080396/" rel="nofollow noopener" target="_blank">PubMed</a>); FAO/WHO/UNU (2001), <em>Human Energy Requirements</em>, Table 5.3 (<a href="https://www.fao.org/4/y5686e/y5686e07.htm" rel="nofollow noopener" target="_blank">fao.org</a>).</p>
+
+          <h3>Use it alongside these</h3>
+          <ul style="margin-bottom:16px;padding-left:24px;color:var(--text)">
+            <li><strong><a href="/">TDEE Calculator</a>:</strong> where you enter the level this tool suggests.</li>
+            <li><strong><a href="/learn/activity-level-guidelines/">Activity Level Guidelines</a>:</strong> what each of the five levels describes, and how to handle weeks that vary.</li>
+            <li><strong><a href="/learn/how-accurate-is-tdee/">How Accurate Is TDEE?</a>:</strong> the other sources of error in the estimate.</li>
+          </ul>
+        </div>
+
+        <h2 id="faq" style="margin-top:48px">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question">Is the activity multiplier the same as PAL?</button>
+            <div class="faq-answer"><p>They are related but not identical. Physical activity level is total energy expenditure divided by basal metabolic rate, measured in a study. The multipliers 1.2 to 1.9 used by our calculator and most online TDEE calculators are conventional estimates of that ratio. The difference shows in the ranges: a 2001 FAO/WHO/UNU expert report puts sedentary and light lifestyles at a PAL of 1.40 to 1.69 and active ones at 1.70 to 1.99, so a measured PAL of 1.6 counts as light activity there and as Moderately Active here. For choosing a setting on this site, use the five multipliers. For comparing yourself with research papers, remember the labels differ.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">What if my week changes with shifts or seasons?</button>
+            <div class="faq-answer"><p>Use a typical week from the last month, not your best week. If you rotate between day and night shifts or between busy and quiet seasons, run the estimate twice, once for each kind of week, and start with the lower of the two results. Then let your weight trend over two to three weeks tell you whether to move up a level.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Does the level change if I use the Katch-McArdle formula?</button>
+            <div class="faq-answer"><p>No. The multiplier describes how active you are and is applied the same way to either formula. Our TDEE calculator uses Mifflin-St Jeor by default and switches to Katch-McArdle when you enter a body fat percentage, and the activity setting you pick stays the same. Only the base number it multiplies changes.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Should I pick a lower level to lose weight faster?</button>
+            <div class="faq-answer"><p>No. Pick the level that matches your activity, then set your deficit from that maintenance figure. Choosing a level that is too low makes the calculated maintenance too low, so the deficit you add on top is larger than you intended and you will lose weight faster than planned. If you are unsure between two levels, take the lower one, but check it against two to three weeks of weigh-ins and adjust by 100 to 200 calories rather than guessing again.</p></div>
+          </div>
+        </div>
+
+        <div class="references" style="margin-top:48px">
+          <h2>References</h2>
+          <ol>
+            <li>Wang, X., Zhuo, Q., Mao, H., Liu, T., Qiu, J., &amp; Gong, W. (2023). Prediction equation of physical activity level based on step counts for Chinese adults: development and validation. <em>Wei Sheng Yan Jiu</em>, 52(2), 213-218. <a href="https://pubmed.ncbi.nlm.nih.gov/37062682/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+            <li>Saeidifard, F., Medina-Inojosa, J. R., Supervia, M., et al. (2018). Differences of energy expenditure while sitting versus standing: a systematic review and meta-analysis. <em>European Journal of Preventive Cardiology</em>, 25(5), 522-538. <a href="https://pubmed.ncbi.nlm.nih.gov/29385357/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+            <li>Poulianiti, K. P., Havenith, G., &amp; Flouris, A. D. (2019). Metabolic energy cost of workers in agriculture, construction, manufacturing, tourism, and transportation industries. <em>Industrial Health</em>, 57(3), 283-305. <a href="https://pubmed.ncbi.nlm.nih.gov/30058597/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+            <li>Yao, M., McCrory, M. A., Ma, G., et al. (2002). Energy requirements of urban Chinese adults with manual or sedentary occupations, determined using the doubly labeled water method. <em>European Journal of Clinical Nutrition</em>, 56(7), 575-584. <a href="https://pubmed.ncbi.nlm.nih.gov/12080396/" rel="nofollow noopener" target="_blank">PubMed</a></li>
+            <li>Food and Agriculture Organization, World Health Organization, &amp; United Nations University (2001). <em>Human Energy Requirements: Report of a Joint FAO/WHO/UNU Expert Consultation</em>, Table 5.3. <a href="https://www.fao.org/4/y5686e/y5686e07.htm" rel="nofollow noopener" target="_blank">fao.org</a></li>
+          </ol>
+        </div>
+
+        <h2 style="margin-top:48px">Related Calculators</h2>
+        <div class="cards-grid" style="margin-bottom:24px">
+          <div class="card">
+            <div class="card-icon card-icon-tdee">TDEE</div>
+            <h3>TDEE Calculator</h3>
+            <p>Enter the level suggested here and get maintenance calories, plus targets for cutting and bulking.</p>
+            <a href="/" class="card-link">Calculate TDEE &rarr;</a>
+          </div>
+          <div class="card">
+            <div class="card-icon card-icon-bmr">BMR</div>
+            <h3>BMR Calculator</h3>
+            <p>See the resting metabolic rate that the activity multiplier is applied to.</p>
+            <a href="/bmr-calculator/" class="card-link">Calculate BMR &rarr;</a>
+          </div>
+          <div class="card">
+            <div class="card-icon card-icon-cal">CAL</div>
+            <h3>Calorie Calculator</h3>
+            <p>Turn the maintenance figure into a daily target for your goal.</p>
+            <a href="/calorie-calculator/" class="card-link">Calculate Calories &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar">
+        <div class="sidebar-card">
+          <h3>Quick Navigation</h3>
+          <ul>
+            <li><a href="#al-results">Result</a></li>
+            <li><a href="#why-it-matters">Why It Matters</a></li>
+            <li><a href="#how-it-works">How the Estimate Works</a></li>
+            <li><a href="#steps-table">Steps Table</a></li>
+            <li><a href="#common-cases">Five Situations</a></li>
+            <li><a href="#check-it">Check It Yourself</a></li>
+            <li><a href="#limits">Limits</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="sidebar-card">
+          <h3>Other Calculators</h3>
+          <ul>
+            <li><a href="/">TDEE Calculator</a></li>
+            <li><a href="/bmr-calculator/">BMR Calculator</a></li>
+            <li><a href="/calorie-calculator/">Calorie Calculator</a></li>
+            <li><a href="/calorie-deficit-calculator/">Calorie Deficit Calculator</a></li>
+            <li><a href="/macros-calculator/">Macros Calculator</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="site-disclaimer">
+  <div class="container">
+<p class="review-line">Reviewed by the TDEEBMR editorial team &middot; Last checked December 7, 2026 &middot; Not medically reviewed &middot; <a href="/editorial-policy/#corrections">Report an error</a></p>
+    This tool provides estimates for educational purposes only. Consult a healthcare professional before making dietary changes.
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="logo">TDEE<span>BMR</span></a>
+        <p>Evidence-based nutrition calculators for smarter dietary decisions.</p>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="/calculators/">All Calculators</a></li>
+          <li><a href="/bmr-calculator/">BMR Calculator</a></li>
+          <li><a href="/bmi-calculator/">BMI Calculator</a></li>
+          <li><a href="/macros-calculator/">Macros Calculator</a></li>
+          <li><a href="/body-fat-calculator/">Body Fat Calculator</a></li>
+          <li><a href="/calorie-deficit-calculator/">Deficit Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/learn/">All Articles</a></li>
+          <li><a href="/learn/how-accurate-is-tdee/">How Accurate Is TDEE?</a></li>
+          <li><a href="/learn/tdee-vs-bmr/">TDEE vs BMR</a></li>
+          <li><a href="/learn/activity-level-guidelines/">Activity Levels</a></li>
+          <li><a href="/learn/metabolic-adaptation/">Metabolic Adaptation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/about/">About Us</a></li>
+          <li><a href="/editorial-policy/">Editorial Policy</a></li>
+          <li><a href="/methodology/">Methodology</a></li>
+          <li><a href="/disclaimer/">Medical Disclaimer</a></li>
+          <li><a href="/privacy/">Privacy Policy</a></li>
+          <li><a href="/terms/">Terms of Use</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 TDEEBMR. All rights reserved. For educational purposes only.
+    </div>
+  </div>
+</footer>
+
+<script src="/js/calculators.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const levels = [
+    { m: 1.2, name: 'Sedentary' },
+    { m: 1.375, name: 'Lightly Active' },
+    { m: 1.55, name: 'Moderately Active' },
+    { m: 1.725, name: 'Very Active' },
+    { m: 1.9, name: 'Extra Active' }
+  ];
+  const jobNames = { '0': 'a seated job', '0.06': 'a job on your feet with light tasks', '0.45': 'heavy manual work' };
+  const thousands = n => n.toLocaleString('en-US');
+
+  function levelFor(pal) {
+    if (pal >= 1.9) return levels[4];
+    return levels.reduce((a, b) => Math.abs(b.m - pal) < Math.abs(a.m - pal) ? b : a);
+  }
+
+  function row(label, value, cls) {
+    const li = document.createElement('li');
+    if (cls) li.className = cls;
+    li.innerHTML = '<span>' + label + '</span><strong>' + value + '</strong>';
+    return li;
+  }
+
+  document.getElementById('al-btn').addEventListener('click', () => {
+    const stepsRaw = document.getElementById('al-steps').value.trim();
+    const sessionsRaw = document.getElementById('al-sessions').value.trim();
+    const steps = stepsRaw === '' ? 5000 : parseFloat(stepsRaw);
+    const sessions = sessionsRaw === '' ? 0 : parseFloat(sessionsRaw);
+    if (isNaN(steps) || steps < 0 || steps > 60000) { alert('Enter your average daily steps as a number between 0 and 60,000, or leave the field blank.'); return; }
+    if (isNaN(sessions) || sessions < 0 || sessions > 14) { alert('Enter the number of training sessions per week as a number from 0 to 14.'); return; }
+
+    const work = parseFloat(document.getElementById('al-work').value);
+    const mins = parseFloat(document.getElementById('al-mins').value);
+    const met = parseFloat(document.getElementById('al-int').value);
+    const captured = document.getElementById('al-captured').value;
+    const weeklyHours = sessions * mins / 60;
+
+    let training = 0;
+    if (captured === 'other') training = (met - 1.3) * weeklyHours / 168;
+    if (captured === 'run') training = (met - 3) * weeklyHours / 168;
+
+    const fromSteps = 1.17 + 0.000028 * steps;
+    const pal = fromSteps + work + training;
+    const level = levelFor(pal);
+
+    document.getElementById('al-pal').textContent = pal.toFixed(2);
+    document.getElementById('al-level').textContent = 'Estimated PAL. Closest setting: ' + level.name + ' (' + level.m + ')';
+
+    const list = document.getElementById('al-breakdown');
+    list.innerHTML = '';
+    list.appendChild(row('Resting baseline and ' + thousands(steps) + ' daily steps' + (stepsRaw === '' ? ' (blank, so 5,000 assumed)' : ''), '+' + fromSteps.toFixed(2)));
+    list.appendChild(row('Job: ' + jobNames[document.getElementById('al-work').value], '+' + work.toFixed(2)));
+    if (sessions > 0) list.appendChild(row('Training: ' + sessions + ' session' + (sessions === 1 ? '' : 's') + ' of ' + mins + ' min', '+' + training.toFixed(2)));
+    list.appendChild(row('Estimate', pal.toFixed(2), 'total'));
+
+    document.getElementById('al-echo').textContent =
+      'With about ' + thousands(steps) + ' steps a day, ' + jobNames[document.getElementById('al-work').value] +
+      (sessions > 0 ? ' and ' + sessions + ' training session' + (sessions === 1 ? '' : 's') + ' a week' : ' and no training') +
+      ', your estimated physical activity level is ' + pal.toFixed(2) + '. Choose ' + level.name +
+      ' in the TDEE calculator.';
+
+    let note = '';
+    if (pal > 1.9) {
+      note = 'This is above the highest multiplier the TDEE calculator offers, so choose Extra Active. Its result may still be below what you burn.';
+    } else {
+      for (let i = 1; i < levels.length; i++) {
+        const line = (levels[i - 1].m + levels[i].m) / 2;
+        if (Math.abs(pal - line) < 0.03) {
+          const other = level === levels[i] ? levels[i - 1] : levels[i];
+          note = 'This is close to the line with ' + other.name + ' (' + other.m + '). If your weight moves in the wrong direction after two to three weeks, try that level.';
+        }
+      }
+    }
+    document.getElementById('al-note').textContent = note;
+
+    const pct = Math.min(100, Math.max(0, ((Math.min(pal, 1.95) - 1.15) / 0.8) * 100));
+    document.getElementById('al-marker').style.left = pct + '%';
+
+    document.getElementById('al-results').classList.add('visible');
+    document.getElementById('al-results').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+});
+</script>
+</body>
+</html>
